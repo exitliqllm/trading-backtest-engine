@@ -42,16 +42,30 @@ machine-readable summaries beside them (`results/*.json`).
 | `bnf/engine.py` | Controlled follow-up: 7 entries + 2 no-stop controls, in-sample 2022–24 vs out-of-sample 2025–26 |
 | `bnf/mean_reversion.py` | Mean-reversion follow-up on the same 5-stock data |
 | `extensive/engine.py` | 10 methods (BNF trend, ATR trend, golden cross, momentum, BNF dip, RSI mean reversion, Bollinger, Donchian, MACD, monthly rotation) + buy-and-hold benchmark |
+| `research/walkforward.py` | Walk-forward pipeline: 5 fixed-parameter hypotheses (momentum rotation, trend + vol targeting, RSI mean reversion) x 3 universes, rolling 3y/1y folds, cost sensitivity 0-50 bps, buy-and-hold + cash benchmarks |
+| `research/results/` | Walk-forward report + JSON summary (Dec 2026 run) |
+| `research/paper_forward.md` | Paper-forward tracker design, weekly log format, pre-declared kill criteria |
+| `tests/test_walkforward.py` | Unit tests for the walk-forward pipeline (synthetic data, no market data needed) |
 | `fetch_data.py` | Downloads the Yahoo Finance daily OHLC the engines expect (see Data below) |
 | `data/sample.csv` | Tiny **synthetic** format sample — not market data, not usable for results |
 | `bnf/results/`, `extensive/results/` | Published reports and JSON summaries from the original Dec 2026 runs |
 
-This is a research backtest, not a tested library. There is no test suite;
-the reports and JSON summaries are the evidence, and the reproduce steps
-below are how you check them. Parameters were canonical textbook values
-chosen before running, not fitted per ticker. Yahoo closes are not
-dividend-adjusted, which understates buy-and-hold total return and so
-biases the comparison *against* buy-and-hold — stated, not hidden.
+This is a research backtest, not a tested library. The walk-forward
+pipeline has unit tests (`tests/test_walkforward.py`); the reports and
+JSON summaries are the evidence, and the reproduce steps below are how
+you check them. Parameters were canonical textbook values chosen before
+running, not fitted per ticker. Yahoo closes are not dividend-adjusted,
+which understates buy-and-hold total return and so biases the comparison
+*against* buy-and-hold — stated, not hidden.
+
+Walk-forward verdict (Dec 2026, details in
+`research/results/walkforward_report.md`): no strategy beats
+buy-and-hold in India; RSI mean reversion has no edge anywhere; trend +
+volatility targeting halves drawdown at the cost of most of the return;
+momentum rotation beats buy-and-hold only in the US full period
+(+1,032% vs +539% at 10 bps/side, but lagged in 2024-2026) and
+marginally in ETFs. Two momentum variants are paper-forward tracked
+under pre-declared kill criteria; nothing here justifies live money.
 
 ## Data
 
@@ -85,6 +99,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # Extensive engine (reads extensive/data/, writes extensive/results/)
 .venv/bin/python extensive/engine.py
+
+# Walk-forward pipeline (reads extensive/data/, writes research/results/)
+.venv/bin/python tests/test_walkforward.py
+.venv/bin/python research/walkforward.py
 ```
 
 Running an engine overwrites its `results/` summaries and writes

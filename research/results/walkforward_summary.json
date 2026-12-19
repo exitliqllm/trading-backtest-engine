@@ -1,0 +1,1722 @@
+{
+  "cost_bps_headline": 10,
+  "universes": {
+    "INDIA": {
+      "tickers": [
+        "RELIANCE.NS",
+        "TCS.NS",
+        "HDFCBANK.NS",
+        "INFY.NS",
+        "SBIN.NS",
+        "ITC.NS",
+        "MARUTI.NS",
+        "LT.NS",
+        "HINDUNILVR.NS",
+        "BAJFINANCE.NS"
+      ],
+      "data_start": "2016-12-19",
+      "data_end": "2026-12-18",
+      "eval_start": "2017-12-21",
+      "benchmarks": {
+        "buy_hold_ew": {
+          "total_return_pct": 163.68,
+          "cagr_pct": 11.63,
+          "sharpe": 0.713,
+          "vol_pct": 17.62,
+          "max_drawdown_pct": -36.97,
+          "hit_rate_monthly_pct": 60.6,
+          "days": 2220
+        },
+        "cash": {
+          "total_return_pct": 0.0,
+          "cagr_pct": 0.0,
+          "sharpe": 0.0,
+          "vol_pct": 0.0,
+          "max_drawdown_pct": 0.0,
+          "hit_rate_monthly_pct": 0.0,
+          "days": 2220
+        },
+        "buy_hold_ew_folds": {
+          "2020": {
+            "total_return_pct": 21.59,
+            "cagr_pct": 21.69,
+            "sharpe": 0.785,
+            "vol_pct": 31.38,
+            "max_drawdown_pct": -36.97,
+            "hit_rate_monthly_pct": 66.7,
+            "days": 251
+          },
+          "2021": {
+            "total_return_pct": 26.36,
+            "cagr_pct": 26.84,
+            "sharpe": 1.588,
+            "vol_pct": 15.76,
+            "max_drawdown_pct": -9.66,
+            "hit_rate_monthly_pct": 58.3,
+            "days": 248
+          },
+          "2022": {
+            "total_return_pct": 1.56,
+            "cagr_pct": 1.59,
+            "sharpe": 0.178,
+            "vol_pct": 19.04,
+            "max_drawdown_pct": -18.62,
+            "hit_rate_monthly_pct": 50.0,
+            "days": 248
+          },
+          "2023": {
+            "total_return_pct": 15.34,
+            "cagr_pct": 15.81,
+            "sharpe": 1.388,
+            "vol_pct": 11.01,
+            "max_drawdown_pct": -8.53,
+            "hit_rate_monthly_pct": 58.3,
+            "days": 245
+          },
+          "2024": {
+            "total_return_pct": 3.74,
+            "cagr_pct": 3.83,
+            "sharpe": 0.33,
+            "vol_pct": 14.7,
+            "max_drawdown_pct": -10.69,
+            "hit_rate_monthly_pct": 58.3,
+            "days": 246
+          },
+          "2025": {
+            "total_return_pct": 11.45,
+            "cagr_pct": 11.6,
+            "sharpe": 0.928,
+            "vol_pct": 12.69,
+            "max_drawdown_pct": -10.2,
+            "hit_rate_monthly_pct": 75.0,
+            "days": 249
+          },
+          "2026": {
+            "total_return_pct": -7.64,
+            "cagr_pct": -8.07,
+            "sharpe": -0.381,
+            "vol_pct": 17.88,
+            "max_drawdown_pct": -20.83,
+            "hit_rate_monthly_pct": 41.7,
+            "days": 238
+          }
+        }
+      },
+      "strategies": {
+        "mom_top3_126": {
+          "headline_10bps": {
+            "total_return_pct": 79.19,
+            "cagr_pct": 6.84,
+            "sharpe": 0.416,
+            "vol_pct": 21.58,
+            "max_drawdown_pct": -55.29,
+            "hit_rate_monthly_pct": 54.1,
+            "days": 2220,
+            "turnover_per_year": 9.59
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 94.98,
+            "10": 79.19,
+            "25": 57.85,
+            "50": 27.75
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 21.99,
+              "cagr_pct": 22.09,
+              "sharpe": 0.749,
+              "vol_pct": 34.91,
+              "max_drawdown_pct": -40.24,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 251,
+              "turnover_per_year": 9.09
+            },
+            "2021": {
+              "total_return_pct": 48.16,
+              "cagr_pct": 49.1,
+              "sharpe": 1.798,
+              "vol_pct": 23.8,
+              "max_drawdown_pct": -18.73,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 248,
+              "turnover_per_year": 8.23
+            },
+            "2022": {
+              "total_return_pct": -8.33,
+              "cagr_pct": -8.46,
+              "sharpe": -0.332,
+              "vol_pct": 20.38,
+              "max_drawdown_pct": -28.19,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 248,
+              "turnover_per_year": 8.72
+            },
+            "2023": {
+              "total_return_pct": 26.83,
+              "cagr_pct": 27.7,
+              "sharpe": 1.896,
+              "vol_pct": 13.37,
+              "max_drawdown_pct": -6.45,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 245,
+              "turnover_per_year": 6.47
+            },
+            "2024": {
+              "total_return_pct": 1.42,
+              "cagr_pct": 1.45,
+              "sharpe": 0.174,
+              "vol_pct": 20.49,
+              "max_drawdown_pct": -11.52,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 246,
+              "turnover_per_year": 10.72
+            },
+            "2025": {
+              "total_return_pct": 3.03,
+              "cagr_pct": 3.07,
+              "sharpe": 0.278,
+              "vol_pct": 14.76,
+              "max_drawdown_pct": -8.07,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 249,
+              "turnover_per_year": 9.69
+            },
+            "2026": {
+              "total_return_pct": -10.67,
+              "cagr_pct": -11.27,
+              "sharpe": -0.432,
+              "vol_pct": 22.05,
+              "max_drawdown_pct": -22.83,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 238,
+              "turnover_per_year": 9.14
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 3
+        },
+        "mom_top3_126_trend": {
+          "headline_10bps": {
+            "total_return_pct": 67.1,
+            "cagr_pct": 6.0,
+            "sharpe": 0.396,
+            "vol_pct": 19.54,
+            "max_drawdown_pct": -46.78,
+            "hit_rate_monthly_pct": 53.2,
+            "days": 2220,
+            "turnover_per_year": 9.11
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 81.05,
+            "10": 67.1,
+            "25": 48.16,
+            "50": 21.2
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 23.48,
+              "cagr_pct": 23.58,
+              "sharpe": 0.946,
+              "vol_pct": 26.01,
+              "max_drawdown_pct": -28.88,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 251,
+              "turnover_per_year": 7.16
+            },
+            "2021": {
+              "total_return_pct": 48.16,
+              "cagr_pct": 49.1,
+              "sharpe": 1.798,
+              "vol_pct": 23.8,
+              "max_drawdown_pct": -18.73,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 248,
+              "turnover_per_year": 8.23
+            },
+            "2022": {
+              "total_return_pct": -8.33,
+              "cagr_pct": -8.46,
+              "sharpe": -0.332,
+              "vol_pct": 20.38,
+              "max_drawdown_pct": -28.19,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 248,
+              "turnover_per_year": 8.72
+            },
+            "2023": {
+              "total_return_pct": 26.83,
+              "cagr_pct": 27.7,
+              "sharpe": 1.896,
+              "vol_pct": 13.37,
+              "max_drawdown_pct": -6.45,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 245,
+              "turnover_per_year": 6.47
+            },
+            "2024": {
+              "total_return_pct": 1.84,
+              "cagr_pct": 1.88,
+              "sharpe": 0.195,
+              "vol_pct": 20.32,
+              "max_drawdown_pct": -11.52,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 246,
+              "turnover_per_year": 10.66
+            },
+            "2025": {
+              "total_return_pct": 3.67,
+              "cagr_pct": 3.72,
+              "sharpe": 0.334,
+              "vol_pct": 13.71,
+              "max_drawdown_pct": -8.07,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 249,
+              "turnover_per_year": 8.26
+            },
+            "2026": {
+              "total_return_pct": -18.55,
+              "cagr_pct": -19.52,
+              "sharpe": -1.148,
+              "vol_pct": 17.57,
+              "max_drawdown_pct": -25.17,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 238,
+              "turnover_per_year": 8.34
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 3
+        },
+        "mom_top5_252": {
+          "headline_10bps": {
+            "total_return_pct": 154.64,
+            "cagr_pct": 11.19,
+            "sharpe": 0.653,
+            "vol_pct": 19.05,
+            "max_drawdown_pct": -43.25,
+            "hit_rate_monthly_pct": 59.6,
+            "days": 2220,
+            "turnover_per_year": 6.04
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 168.54,
+            "10": 154.64,
+            "25": 135.11,
+            "50": 105.82
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 9.12,
+              "cagr_pct": 9.16,
+              "sharpe": 0.431,
+              "vol_pct": 33.55,
+              "max_drawdown_pct": -39.74,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 251,
+              "turnover_per_year": 7.06
+            },
+            "2021": {
+              "total_return_pct": 33.69,
+              "cagr_pct": 34.31,
+              "sharpe": 1.76,
+              "vol_pct": 17.66,
+              "max_drawdown_pct": -9.32,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 248,
+              "turnover_per_year": 5.97
+            },
+            "2022": {
+              "total_return_pct": 5.04,
+              "cagr_pct": 5.12,
+              "sharpe": 0.356,
+              "vol_pct": 19.17,
+              "max_drawdown_pct": -19.95,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 248,
+              "turnover_per_year": 5.37
+            },
+            "2023": {
+              "total_return_pct": 19.53,
+              "cagr_pct": 20.14,
+              "sharpe": 1.722,
+              "vol_pct": 11.01,
+              "max_drawdown_pct": -5.87,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 245,
+              "turnover_per_year": 5.47
+            },
+            "2024": {
+              "total_return_pct": -2.28,
+              "cagr_pct": -2.34,
+              "sharpe": -0.049,
+              "vol_pct": 17.39,
+              "max_drawdown_pct": -11.08,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 246,
+              "turnover_per_year": 5.79
+            },
+            "2025": {
+              "total_return_pct": 15.82,
+              "cagr_pct": 16.03,
+              "sharpe": 1.204,
+              "vol_pct": 13.05,
+              "max_drawdown_pct": -9.99,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 249,
+              "turnover_per_year": 7.5
+            },
+            "2026": {
+              "total_return_pct": -6.05,
+              "cagr_pct": -6.4,
+              "sharpe": -0.243,
+              "vol_pct": 19.44,
+              "max_drawdown_pct": -19.35,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 238,
+              "turnover_per_year": 6.43
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 5
+        },
+        "trend_vol10": {
+          "headline_10bps": {
+            "total_return_pct": 55.16,
+            "cagr_pct": 5.11,
+            "sharpe": 0.601,
+            "vol_pct": 8.97,
+            "max_drawdown_pct": -17.68,
+            "hit_rate_monthly_pct": 45.9,
+            "days": 2220,
+            "turnover_per_year": 6.71
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 64.61,
+            "10": 55.16,
+            "25": 41.98,
+            "50": 22.44
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 9.53,
+              "cagr_pct": 9.57,
+              "sharpe": 1.093,
+              "vol_pct": 8.71,
+              "max_drawdown_pct": -8.29,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 251,
+              "turnover_per_year": 3.86
+            },
+            "2021": {
+              "total_return_pct": 18.5,
+              "cagr_pct": 18.83,
+              "sharpe": 1.685,
+              "vol_pct": 10.57,
+              "max_drawdown_pct": -8.3,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 248,
+              "turnover_per_year": 2.86
+            },
+            "2022": {
+              "total_return_pct": 0.54,
+              "cagr_pct": 0.55,
+              "sharpe": 0.106,
+              "vol_pct": 8.52,
+              "max_drawdown_pct": -7.81,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 248,
+              "turnover_per_year": 5.45
+            },
+            "2023": {
+              "total_return_pct": 14.83,
+              "cagr_pct": 15.28,
+              "sharpe": 1.591,
+              "vol_pct": 9.2,
+              "max_drawdown_pct": -5.82,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 245,
+              "turnover_per_year": 5.66
+            },
+            "2024": {
+              "total_return_pct": 0.2,
+              "cagr_pct": 0.21,
+              "sharpe": 0.072,
+              "vol_pct": 10.5,
+              "max_drawdown_pct": -8.59,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 246,
+              "turnover_per_year": 5.9
+            },
+            "2025": {
+              "total_return_pct": 1.61,
+              "cagr_pct": 1.63,
+              "sharpe": 0.282,
+              "vol_pct": 6.45,
+              "max_drawdown_pct": -7.54,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 249,
+              "turnover_per_year": 9.92
+            },
+            "2026": {
+              "total_return_pct": -9.08,
+              "cagr_pct": -9.59,
+              "sharpe": -1.858,
+              "vol_pct": 5.35,
+              "max_drawdown_pct": -11.26,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 238,
+              "turnover_per_year": 10.44
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 0
+        },
+        "rsi2_regime": {
+          "headline_10bps": {
+            "total_return_pct": 0.3,
+            "cagr_pct": 0.03,
+            "sharpe": 0.041,
+            "vol_pct": 7.33,
+            "max_drawdown_pct": -13.25,
+            "hit_rate_monthly_pct": 18.3,
+            "days": 2220,
+            "turnover_per_year": 10.1
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 9.61,
+            "10": 0.3,
+            "25": -12.23,
+            "50": -29.77
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": -1.64,
+              "cagr_pct": -1.65,
+              "sharpe": -0.125,
+              "vol_pct": 9.55,
+              "max_drawdown_pct": -7.54,
+              "hit_rate_monthly_pct": 33.3,
+              "days": 251,
+              "turnover_per_year": 12.05
+            },
+            "2021": {
+              "total_return_pct": 5.68,
+              "cagr_pct": 5.77,
+              "sharpe": 0.912,
+              "vol_pct": 6.38,
+              "max_drawdown_pct": -4.37,
+              "hit_rate_monthly_pct": 25.0,
+              "days": 248,
+              "turnover_per_year": 10.16
+            },
+            "2022": {
+              "total_return_pct": 0.25,
+              "cagr_pct": 0.26,
+              "sharpe": 0.694,
+              "vol_pct": 0.37,
+              "max_drawdown_pct": -0.1,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 248,
+              "turnover_per_year": 2.03
+            },
+            "2023": {
+              "total_return_pct": 5.24,
+              "cagr_pct": 5.39,
+              "sharpe": 1.44,
+              "vol_pct": 3.69,
+              "max_drawdown_pct": -0.42,
+              "hit_rate_monthly_pct": 25.0,
+              "days": 245,
+              "turnover_per_year": 6.17
+            },
+            "2024": {
+              "total_return_pct": -4.57,
+              "cagr_pct": -4.68,
+              "sharpe": -0.531,
+              "vol_pct": 8.35,
+              "max_drawdown_pct": -9.19,
+              "hit_rate_monthly_pct": 25.0,
+              "days": 246,
+              "turnover_per_year": 24.59
+            },
+            "2025": {
+              "total_return_pct": -0.75,
+              "cagr_pct": -0.75,
+              "sharpe": -0.236,
+              "vol_pct": 3.01,
+              "max_drawdown_pct": -2.41,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 249,
+              "turnover_per_year": 8.1
+            },
+            "2026": {
+              "total_return_pct": -3.21,
+              "cagr_pct": -3.4,
+              "sharpe": -0.53,
+              "vol_pct": 6.17,
+              "max_drawdown_pct": -6.68,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 238,
+              "turnover_per_year": 8.47
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 1
+        }
+      },
+      "fold_years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "US": {
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "GOOGL",
+        "META",
+        "JPM",
+        "JNJ",
+        "XOM",
+        "PG"
+      ],
+      "data_start": "2016-12-19",
+      "data_end": "2026-12-18",
+      "eval_start": "2017-12-19",
+      "benchmarks": {
+        "buy_hold_ew": {
+          "total_return_pct": 538.88,
+          "cagr_pct": 22.95,
+          "sharpe": 0.886,
+          "vol_pct": 27.64,
+          "max_drawdown_pct": -36.91,
+          "hit_rate_monthly_pct": 63.3,
+          "days": 2262
+        },
+        "cash": {
+          "total_return_pct": 0.0,
+          "cagr_pct": 0.0,
+          "sharpe": 0.0,
+          "vol_pct": 0.0,
+          "max_drawdown_pct": 0.0,
+          "hit_rate_monthly_pct": 0.0,
+          "days": 2262
+        },
+        "buy_hold_ew_folds": {
+          "2020": {
+            "total_return_pct": 40.11,
+            "cagr_pct": 39.93,
+            "sharpe": 1.101,
+            "vol_pct": 36.64,
+            "max_drawdown_pct": -28.92,
+            "hit_rate_monthly_pct": 66.7,
+            "days": 253
+          },
+          "2021": {
+            "total_return_pct": 43.6,
+            "cagr_pct": 43.6,
+            "sharpe": 2.006,
+            "vol_pct": 18.94,
+            "max_drawdown_pct": -8.49,
+            "hit_rate_monthly_pct": 83.3,
+            "days": 252
+          },
+          "2022": {
+            "total_return_pct": -32.38,
+            "cagr_pct": -32.48,
+            "sharpe": -1.0,
+            "vol_pct": 33.62,
+            "max_drawdown_pct": -36.33,
+            "hit_rate_monthly_pct": 33.3,
+            "days": 251
+          },
+          "2023": {
+            "total_return_pct": 75.46,
+            "cagr_pct": 76.25,
+            "sharpe": 2.746,
+            "vol_pct": 21.5,
+            "max_drawdown_pct": -10.47,
+            "hit_rate_monthly_pct": 83.3,
+            "days": 250
+          },
+          "2024": {
+            "total_return_pct": 74.16,
+            "cagr_pct": 74.16,
+            "sharpe": 2.085,
+            "vol_pct": 28.58,
+            "max_drawdown_pct": -18.51,
+            "hit_rate_monthly_pct": 75.0,
+            "days": 252
+          },
+          "2025": {
+            "total_return_pct": 28.9,
+            "cagr_pct": 29.16,
+            "sharpe": 0.95,
+            "vol_pct": 32.44,
+            "max_drawdown_pct": -27.8,
+            "hit_rate_monthly_pct": 50.0,
+            "days": 250
+          },
+          "2026": {
+            "total_return_pct": -9.73,
+            "cagr_pct": -10.07,
+            "sharpe": -0.185,
+            "vol_pct": 31.35,
+            "max_drawdown_pct": -32.93,
+            "hit_rate_monthly_pct": 50.0,
+            "days": 243
+          }
+        }
+      },
+      "strategies": {
+        "mom_top3_126": {
+          "headline_10bps": {
+            "total_return_pct": 1031.81,
+            "cagr_pct": 31.04,
+            "sharpe": 1.134,
+            "vol_pct": 27.1,
+            "max_drawdown_pct": -30.96,
+            "hit_rate_monthly_pct": 63.3,
+            "days": 2262,
+            "turnover_per_year": 7.6
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 1111.77,
+            "10": 1031.81,
+            "25": 921.57,
+            "50": 760.98
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 62.92,
+              "cagr_pct": 62.6,
+              "sharpe": 1.273,
+              "vol_pct": 46.88,
+              "max_drawdown_pct": -30.25,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 253,
+              "turnover_per_year": 4.83
+            },
+            "2021": {
+              "total_return_pct": 48.3,
+              "cagr_pct": 48.3,
+              "sharpe": 1.81,
+              "vol_pct": 23.28,
+              "max_drawdown_pct": -10.37,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 252,
+              "turnover_per_year": 7.03
+            },
+            "2022": {
+              "total_return_pct": -16.49,
+              "cagr_pct": -16.55,
+              "sharpe": -0.661,
+              "vol_pct": 23.27,
+              "max_drawdown_pct": -29.5,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 251,
+              "turnover_per_year": 8.65
+            },
+            "2023": {
+              "total_return_pct": 68.9,
+              "cagr_pct": 69.61,
+              "sharpe": 2.088,
+              "vol_pct": 27.06,
+              "max_drawdown_pct": -13.31,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 7.76
+            },
+            "2024": {
+              "total_return_pct": 67.58,
+              "cagr_pct": 67.58,
+              "sharpe": 1.951,
+              "vol_pct": 28.56,
+              "max_drawdown_pct": -18.07,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 252,
+              "turnover_per_year": 8.88
+            },
+            "2025": {
+              "total_return_pct": 18.01,
+              "cagr_pct": 18.16,
+              "sharpe": 0.863,
+              "vol_pct": 22.19,
+              "max_drawdown_pct": -26.97,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 250,
+              "turnover_per_year": 9.54
+            },
+            "2026": {
+              "total_return_pct": -2.84,
+              "cagr_pct": -2.95,
+              "sharpe": -0.105,
+              "vol_pct": 16.11,
+              "max_drawdown_pct": -17.41,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 243,
+              "turnover_per_year": 12.17
+            }
+          },
+          "beats_benchmark_total": true,
+          "folds_beating_benchmark": 4
+        },
+        "mom_top3_126_trend": {
+          "headline_10bps": {
+            "total_return_pct": 963.19,
+            "cagr_pct": 30.13,
+            "sharpe": 1.116,
+            "vol_pct": 26.85,
+            "max_drawdown_pct": -30.25,
+            "hit_rate_monthly_pct": 63.3,
+            "days": 2262,
+            "turnover_per_year": 7.61
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 1038.38,
+            "10": 963.19,
+            "25": 859.53,
+            "50": 708.57
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 62.92,
+              "cagr_pct": 62.6,
+              "sharpe": 1.273,
+              "vol_pct": 46.88,
+              "max_drawdown_pct": -30.25,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 253,
+              "turnover_per_year": 4.83
+            },
+            "2021": {
+              "total_return_pct": 48.3,
+              "cagr_pct": 48.3,
+              "sharpe": 1.81,
+              "vol_pct": 23.28,
+              "max_drawdown_pct": -10.37,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 252,
+              "turnover_per_year": 7.03
+            },
+            "2022": {
+              "total_return_pct": -15.16,
+              "cagr_pct": -15.21,
+              "sharpe": -0.653,
+              "vol_pct": 21.66,
+              "max_drawdown_pct": -26.31,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 251,
+              "turnover_per_year": 8.33
+            },
+            "2023": {
+              "total_return_pct": 68.9,
+              "cagr_pct": 69.61,
+              "sharpe": 2.088,
+              "vol_pct": 27.06,
+              "max_drawdown_pct": -13.31,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 7.76
+            },
+            "2024": {
+              "total_return_pct": 67.58,
+              "cagr_pct": 67.58,
+              "sharpe": 1.951,
+              "vol_pct": 28.56,
+              "max_drawdown_pct": -18.07,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 252,
+              "turnover_per_year": 8.88
+            },
+            "2025": {
+              "total_return_pct": 14.13,
+              "cagr_pct": 14.25,
+              "sharpe": 0.722,
+              "vol_pct": 21.73,
+              "max_drawdown_pct": -26.97,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 250,
+              "turnover_per_year": 8.73
+            },
+            "2026": {
+              "total_return_pct": -2.84,
+              "cagr_pct": -2.95,
+              "sharpe": -0.105,
+              "vol_pct": 16.11,
+              "max_drawdown_pct": -17.41,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 243,
+              "turnover_per_year": 12.17
+            }
+          },
+          "beats_benchmark_total": true,
+          "folds_beating_benchmark": 4
+        },
+        "mom_top5_252": {
+          "headline_10bps": {
+            "total_return_pct": 613.12,
+            "cagr_pct": 24.46,
+            "sharpe": 0.986,
+            "vol_pct": 25.52,
+            "max_drawdown_pct": -30.89,
+            "hit_rate_monthly_pct": 63.3,
+            "days": 2262,
+            "turnover_per_year": 6.05
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 652.83,
+            "10": 613.12,
+            "25": 557.42,
+            "50": 474.03
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 48.8,
+              "cagr_pct": 48.56,
+              "sharpe": 1.157,
+              "vol_pct": 41.85,
+              "max_drawdown_pct": -30.89,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 253,
+              "turnover_per_year": 5.49
+            },
+            "2021": {
+              "total_return_pct": 50.02,
+              "cagr_pct": 50.02,
+              "sharpe": 1.972,
+              "vol_pct": 21.78,
+              "max_drawdown_pct": -11.85,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 4.71
+            },
+            "2022": {
+              "total_return_pct": -15.53,
+              "cagr_pct": -15.59,
+              "sharpe": -0.512,
+              "vol_pct": 26.32,
+              "max_drawdown_pct": -27.45,
+              "hit_rate_monthly_pct": 33.3,
+              "days": 251,
+              "turnover_per_year": 4.87
+            },
+            "2023": {
+              "total_return_pct": 42.41,
+              "cagr_pct": 42.82,
+              "sharpe": 1.945,
+              "vol_pct": 19.29,
+              "max_drawdown_pct": -10.88,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 7.64
+            },
+            "2024": {
+              "total_return_pct": 58.91,
+              "cagr_pct": 58.91,
+              "sharpe": 2.085,
+              "vol_pct": 23.56,
+              "max_drawdown_pct": -15.68,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 4.77
+            },
+            "2025": {
+              "total_return_pct": 15.07,
+              "cagr_pct": 15.2,
+              "sharpe": 0.64,
+              "vol_pct": 28.29,
+              "max_drawdown_pct": -28.28,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 250,
+              "turnover_per_year": 7.02
+            },
+            "2026": {
+              "total_return_pct": 11.63,
+              "cagr_pct": 12.09,
+              "sharpe": 0.917,
+              "vol_pct": 13.43,
+              "max_drawdown_pct": -10.65,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 243,
+              "turnover_per_year": 6.28
+            }
+          },
+          "beats_benchmark_total": true,
+          "folds_beating_benchmark": 4
+        },
+        "trend_vol10": {
+          "headline_10bps": {
+            "total_return_pct": 115.06,
+            "cagr_pct": 8.91,
+            "sharpe": 0.928,
+            "vol_pct": 9.7,
+            "max_drawdown_pct": -13.88,
+            "hit_rate_monthly_pct": 61.5,
+            "days": 2262,
+            "turnover_per_year": 4.15
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 123.23,
+            "10": 115.06,
+            "25": 103.37,
+            "50": 85.26
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 4.25,
+              "cagr_pct": 4.23,
+              "sharpe": 0.427,
+              "vol_pct": 11.16,
+              "max_drawdown_pct": -12.66,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 253,
+              "turnover_per_year": 3.1
+            },
+            "2021": {
+              "total_return_pct": 23.2,
+              "cagr_pct": 23.2,
+              "sharpe": 2.081,
+              "vol_pct": 10.28,
+              "max_drawdown_pct": -4.8,
+              "hit_rate_monthly_pct": 91.7,
+              "days": 252,
+              "turnover_per_year": 2.98
+            },
+            "2022": {
+              "total_return_pct": -5.53,
+              "cagr_pct": -5.55,
+              "sharpe": -1.033,
+              "vol_pct": 5.38,
+              "max_drawdown_pct": -6.31,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 251,
+              "turnover_per_year": 1.65
+            },
+            "2023": {
+              "total_return_pct": 22.56,
+              "cagr_pct": 22.76,
+              "sharpe": 2.344,
+              "vol_pct": 8.92,
+              "max_drawdown_pct": -6.03,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 2.64
+            },
+            "2024": {
+              "total_return_pct": 25.55,
+              "cagr_pct": 25.55,
+              "sharpe": 2.176,
+              "vol_pct": 10.73,
+              "max_drawdown_pct": -8.28,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 252,
+              "turnover_per_year": 3.53
+            },
+            "2025": {
+              "total_return_pct": 9.2,
+              "cagr_pct": 9.27,
+              "sharpe": 1.061,
+              "vol_pct": 8.72,
+              "max_drawdown_pct": -8.38,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 5.16
+            },
+            "2026": {
+              "total_return_pct": -2.37,
+              "cagr_pct": -2.46,
+              "sharpe": -0.173,
+              "vol_pct": 10.93,
+              "max_drawdown_pct": -11.53,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 243,
+              "turnover_per_year": 7.11
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 2
+        },
+        "rsi2_regime": {
+          "headline_10bps": {
+            "total_return_pct": 9.63,
+            "cagr_pct": 1.03,
+            "sharpe": 0.193,
+            "vol_pct": 6.35,
+            "max_drawdown_pct": -10.09,
+            "hit_rate_monthly_pct": 18.3,
+            "days": 2262,
+            "turnover_per_year": 8.62
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 18.45,
+            "10": 9.63,
+            "25": -2.39,
+            "50": -19.6
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 3.99,
+              "cagr_pct": 3.97,
+              "sharpe": 0.434,
+              "vol_pct": 10.1,
+              "max_drawdown_pct": -4.85,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 253,
+              "turnover_per_year": 5.31
+            },
+            "2021": {
+              "total_return_pct": 7.26,
+              "cagr_pct": 7.26,
+              "sharpe": 1.15,
+              "vol_pct": 6.26,
+              "max_drawdown_pct": -1.66,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 252,
+              "turnover_per_year": 14.0
+            },
+            "2022": {
+              "total_return_pct": -6.31,
+              "cagr_pct": -6.33,
+              "sharpe": -1.036,
+              "vol_pct": 6.12,
+              "max_drawdown_pct": -6.31,
+              "hit_rate_monthly_pct": 0.0,
+              "days": 251,
+              "turnover_per_year": 2.01
+            },
+            "2023": {
+              "total_return_pct": 1.01,
+              "cagr_pct": 1.02,
+              "sharpe": 0.381,
+              "vol_pct": 2.75,
+              "max_drawdown_pct": -2.35,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 250,
+              "turnover_per_year": 10.08
+            },
+            "2024": {
+              "total_return_pct": 1.56,
+              "cagr_pct": 1.56,
+              "sharpe": 0.322,
+              "vol_pct": 5.22,
+              "max_drawdown_pct": -4.24,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 252,
+              "turnover_per_year": 10.0
+            },
+            "2025": {
+              "total_return_pct": -1.21,
+              "cagr_pct": -1.22,
+              "sharpe": -0.266,
+              "vol_pct": 4.26,
+              "max_drawdown_pct": -5.8,
+              "hit_rate_monthly_pct": 25.0,
+              "days": 250,
+              "turnover_per_year": 12.1
+            },
+            "2026": {
+              "total_return_pct": 4.21,
+              "cagr_pct": 4.37,
+              "sharpe": 0.565,
+              "vol_pct": 8.15,
+              "max_drawdown_pct": -5.22,
+              "hit_rate_monthly_pct": 33.3,
+              "days": 243,
+              "turnover_per_year": 12.44
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 2
+        }
+      },
+      "fold_years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "ETF": {
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "IWM",
+        "VTI",
+        "EFA",
+        "GLD",
+        "TLT"
+      ],
+      "data_start": "2016-12-19",
+      "data_end": "2026-12-18",
+      "eval_start": "2017-12-19",
+      "benchmarks": {
+        "buy_hold_ew": {
+          "total_return_pct": 127.52,
+          "cagr_pct": 9.59,
+          "sharpe": 0.673,
+          "vol_pct": 15.37,
+          "max_drawdown_pct": -26.65,
+          "hit_rate_monthly_pct": 65.1,
+          "days": 2262
+        },
+        "cash": {
+          "total_return_pct": 0.0,
+          "cagr_pct": 0.0,
+          "sharpe": 0.0,
+          "vol_pct": 0.0,
+          "max_drawdown_pct": 0.0,
+          "hit_rate_monthly_pct": 0.0,
+          "days": 2262
+        },
+        "buy_hold_ew_folds": {
+          "2020": {
+            "total_return_pct": 20.2,
+            "cagr_pct": 20.11,
+            "sharpe": 0.907,
+            "vol_pct": 23.21,
+            "max_drawdown_pct": -24.64,
+            "hit_rate_monthly_pct": 66.7,
+            "days": 253
+          },
+          "2021": {
+            "total_return_pct": 14.41,
+            "cagr_pct": 14.41,
+            "sharpe": 1.242,
+            "vol_pct": 11.35,
+            "max_drawdown_pct": -5.62,
+            "hit_rate_monthly_pct": 75.0,
+            "days": 252
+          },
+          "2022": {
+            "total_return_pct": -20.25,
+            "cagr_pct": -20.33,
+            "sharpe": -1.013,
+            "vol_pct": 20.38,
+            "max_drawdown_pct": -25.82,
+            "hit_rate_monthly_pct": 33.3,
+            "days": 251
+          },
+          "2023": {
+            "total_return_pct": 22.29,
+            "cagr_pct": 22.49,
+            "sharpe": 1.835,
+            "vol_pct": 11.41,
+            "max_drawdown_pct": -9.93,
+            "hit_rate_monthly_pct": 66.7,
+            "days": 250
+          },
+          "2024": {
+            "total_return_pct": 17.0,
+            "cagr_pct": 17.0,
+            "sharpe": 1.388,
+            "vol_pct": 11.82,
+            "max_drawdown_pct": -7.71,
+            "hit_rate_monthly_pct": 75.0,
+            "days": 252
+          },
+          "2025": {
+            "total_return_pct": 22.81,
+            "cagr_pct": 23.01,
+            "sharpe": 1.395,
+            "vol_pct": 15.72,
+            "max_drawdown_pct": -15.39,
+            "hit_rate_monthly_pct": 83.3,
+            "days": 250
+          },
+          "2026": {
+            "total_return_pct": 2.22,
+            "cagr_pct": 2.3,
+            "sharpe": 0.218,
+            "vol_pct": 17.19,
+            "max_drawdown_pct": -14.1,
+            "hit_rate_monthly_pct": 41.7,
+            "days": 243
+          }
+        }
+      },
+      "strategies": {
+        "mom_top3_126": {
+          "headline_10bps": {
+            "total_return_pct": 95.63,
+            "cagr_pct": 7.76,
+            "sharpe": 0.54,
+            "vol_pct": 16.33,
+            "max_drawdown_pct": -28.27,
+            "hit_rate_monthly_pct": 64.2,
+            "days": 2262,
+            "turnover_per_year": 6.79
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 107.91,
+            "10": 95.63,
+            "25": 78.53,
+            "50": 53.26
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 30.6,
+              "cagr_pct": 30.46,
+              "sharpe": 1.365,
+              "vol_pct": 21.12,
+              "max_drawdown_pct": -20.74,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 253,
+              "turnover_per_year": 6.03
+            },
+            "2021": {
+              "total_return_pct": 18.68,
+              "cagr_pct": 18.68,
+              "sharpe": 1.269,
+              "vol_pct": 14.3,
+              "max_drawdown_pct": -6.12,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 4.83
+            },
+            "2022": {
+              "total_return_pct": -22.72,
+              "cagr_pct": -22.79,
+              "sharpe": -1.238,
+              "vol_pct": 19.38,
+              "max_drawdown_pct": -27.33,
+              "hit_rate_monthly_pct": 33.3,
+              "days": 251,
+              "turnover_per_year": 9.2
+            },
+            "2023": {
+              "total_return_pct": 20.99,
+              "cagr_pct": 21.17,
+              "sharpe": 1.67,
+              "vol_pct": 11.93,
+              "max_drawdown_pct": -10.44,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 250,
+              "turnover_per_year": 4.85
+            },
+            "2024": {
+              "total_return_pct": 14.69,
+              "cagr_pct": 14.69,
+              "sharpe": 1.119,
+              "vol_pct": 13.0,
+              "max_drawdown_pct": -9.34,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 7.37
+            },
+            "2025": {
+              "total_return_pct": 22.19,
+              "cagr_pct": 22.38,
+              "sharpe": 1.397,
+              "vol_pct": 15.29,
+              "max_drawdown_pct": -13.36,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 7.53
+            },
+            "2026": {
+              "total_return_pct": 2.9,
+              "cagr_pct": 3.01,
+              "sharpe": 0.25,
+              "vol_pct": 19.49,
+              "max_drawdown_pct": -12.98,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 243,
+              "turnover_per_year": 5.31
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 3
+        },
+        "mom_top3_126_trend": {
+          "headline_10bps": {
+            "total_return_pct": 100.98,
+            "cagr_pct": 8.09,
+            "sharpe": 0.637,
+            "vol_pct": 13.7,
+            "max_drawdown_pct": -22.28,
+            "hit_rate_monthly_pct": 62.4,
+            "days": 2262,
+            "turnover_per_year": 6.43
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 112.91,
+            "10": 100.98,
+            "25": 84.3,
+            "50": 59.48
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 29.95,
+              "cagr_pct": 29.82,
+              "sharpe": 1.702,
+              "vol_pct": 16.11,
+              "max_drawdown_pct": -15.15,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 253,
+              "turnover_per_year": 6.37
+            },
+            "2021": {
+              "total_return_pct": 18.68,
+              "cagr_pct": 18.68,
+              "sharpe": 1.269,
+              "vol_pct": 14.3,
+              "max_drawdown_pct": -6.12,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 4.83
+            },
+            "2022": {
+              "total_return_pct": -16.45,
+              "cagr_pct": -16.51,
+              "sharpe": -1.778,
+              "vol_pct": 9.87,
+              "max_drawdown_pct": -18.26,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 251,
+              "turnover_per_year": 5.03
+            },
+            "2023": {
+              "total_return_pct": 10.49,
+              "cagr_pct": 10.58,
+              "sharpe": 0.982,
+              "vol_pct": 10.84,
+              "max_drawdown_pct": -10.44,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 250,
+              "turnover_per_year": 5.51
+            },
+            "2024": {
+              "total_return_pct": 14.69,
+              "cagr_pct": 14.69,
+              "sharpe": 1.119,
+              "vol_pct": 13.0,
+              "max_drawdown_pct": -9.34,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 252,
+              "turnover_per_year": 7.37
+            },
+            "2025": {
+              "total_return_pct": 25.39,
+              "cagr_pct": 25.62,
+              "sharpe": 1.988,
+              "vol_pct": 11.83,
+              "max_drawdown_pct": -7.41,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 250,
+              "turnover_per_year": 5.98
+            },
+            "2026": {
+              "total_return_pct": 4.01,
+              "cagr_pct": 4.16,
+              "sharpe": 0.311,
+              "vol_pct": 18.78,
+              "max_drawdown_pct": -12.74,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 243,
+              "turnover_per_year": 6.32
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 5
+        },
+        "mom_top5_252": {
+          "headline_10bps": {
+            "total_return_pct": 134.19,
+            "cagr_pct": 9.94,
+            "sharpe": 0.675,
+            "vol_pct": 15.91,
+            "max_drawdown_pct": -28.11,
+            "hit_rate_monthly_pct": 62.4,
+            "days": 2262,
+            "turnover_per_year": 3.57
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 141.79,
+            "10": 134.19,
+            "25": 123.23,
+            "50": 106.08
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 22.82,
+              "cagr_pct": 22.72,
+              "sharpe": 1.113,
+              "vol_pct": 20.24,
+              "max_drawdown_pct": -18.93,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 253,
+              "turnover_per_year": 3.74
+            },
+            "2021": {
+              "total_return_pct": 18.14,
+              "cagr_pct": 18.14,
+              "sharpe": 1.272,
+              "vol_pct": 13.85,
+              "max_drawdown_pct": -6.15,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 252,
+              "turnover_per_year": 2.91
+            },
+            "2022": {
+              "total_return_pct": -19.67,
+              "cagr_pct": -19.74,
+              "sharpe": -0.955,
+              "vol_pct": 20.77,
+              "max_drawdown_pct": -27.53,
+              "hit_rate_monthly_pct": 33.3,
+              "days": 251,
+              "turnover_per_year": 3.65
+            },
+            "2023": {
+              "total_return_pct": 16.73,
+              "cagr_pct": 16.87,
+              "sharpe": 1.445,
+              "vol_pct": 11.22,
+              "max_drawdown_pct": -10.43,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 250,
+              "turnover_per_year": 4.54
+            },
+            "2024": {
+              "total_return_pct": 18.95,
+              "cagr_pct": 18.95,
+              "sharpe": 1.455,
+              "vol_pct": 12.46,
+              "max_drawdown_pct": -7.56,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 252,
+              "turnover_per_year": 3.68
+            },
+            "2025": {
+              "total_return_pct": 23.85,
+              "cagr_pct": 24.06,
+              "sharpe": 1.423,
+              "vol_pct": 16.05,
+              "max_drawdown_pct": -15.45,
+              "hit_rate_monthly_pct": 83.3,
+              "days": 250,
+              "turnover_per_year": 2.8
+            },
+            "2026": {
+              "total_return_pct": 3.9,
+              "cagr_pct": 4.05,
+              "sharpe": 0.309,
+              "vol_pct": 18.24,
+              "max_drawdown_pct": -13.61,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 243,
+              "turnover_per_year": 4.15
+            }
+          },
+          "beats_benchmark_total": true,
+          "folds_beating_benchmark": 6
+        },
+        "trend_vol10": {
+          "headline_10bps": {
+            "total_return_pct": 49.41,
+            "cagr_pct": 4.57,
+            "sharpe": 0.56,
+            "vol_pct": 8.65,
+            "max_drawdown_pct": -14.32,
+            "hit_rate_monthly_pct": 53.2,
+            "days": 2262,
+            "turnover_per_year": 4.3
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 55.3,
+            "10": 49.41,
+            "25": 40.98,
+            "50": 27.98
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": 0.77,
+              "cagr_pct": 0.77,
+              "sharpe": 0.127,
+              "vol_pct": 9.8,
+              "max_drawdown_pct": -14.32,
+              "hit_rate_monthly_pct": 50.0,
+              "days": 253,
+              "turnover_per_year": 5.39
+            },
+            "2021": {
+              "total_return_pct": 10.51,
+              "cagr_pct": 10.51,
+              "sharpe": 1.07,
+              "vol_pct": 9.79,
+              "max_drawdown_pct": -4.97,
+              "hit_rate_monthly_pct": 75.0,
+              "days": 252,
+              "turnover_per_year": 2.42
+            },
+            "2022": {
+              "total_return_pct": -4.85,
+              "cagr_pct": -4.87,
+              "sharpe": -1.811,
+              "vol_pct": 2.74,
+              "max_drawdown_pct": -4.92,
+              "hit_rate_monthly_pct": 0.0,
+              "days": 251,
+              "turnover_per_year": 2.84
+            },
+            "2023": {
+              "total_return_pct": 8.39,
+              "cagr_pct": 8.46,
+              "sharpe": 1.05,
+              "vol_pct": 8.04,
+              "max_drawdown_pct": -6.9,
+              "hit_rate_monthly_pct": 58.3,
+              "days": 250,
+              "turnover_per_year": 3.94
+            },
+            "2024": {
+              "total_return_pct": 10.83,
+              "cagr_pct": 10.83,
+              "sharpe": 1.053,
+              "vol_pct": 10.26,
+              "max_drawdown_pct": -6.37,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 252,
+              "turnover_per_year": 2.59
+            },
+            "2025": {
+              "total_return_pct": 9.89,
+              "cagr_pct": 9.97,
+              "sharpe": 1.103,
+              "vol_pct": 8.99,
+              "max_drawdown_pct": -8.3,
+              "hit_rate_monthly_pct": 66.7,
+              "days": 250,
+              "turnover_per_year": 6.43
+            },
+            "2026": {
+              "total_return_pct": -3.62,
+              "cagr_pct": -3.75,
+              "sharpe": -0.339,
+              "vol_pct": 9.83,
+              "max_drawdown_pct": -8.92,
+              "hit_rate_monthly_pct": 41.7,
+              "days": 243,
+              "turnover_per_year": 9.71
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 1
+        },
+        "rsi2_regime": {
+          "headline_10bps": {
+            "total_return_pct": 6.46,
+            "cagr_pct": 0.7,
+            "sharpe": 0.229,
+            "vol_pct": 3.28,
+            "max_drawdown_pct": -9.51,
+            "hit_rate_monthly_pct": 11.0,
+            "days": 2262,
+            "turnover_per_year": 4.23
+          },
+          "cost_sensitivity_total_return_pct": {
+            "0": 10.57,
+            "10": 6.46,
+            "25": 0.56,
+            "50": -8.58
+          },
+          "folds": {
+            "2020": {
+              "total_return_pct": -0.29,
+              "cagr_pct": -0.29,
+              "sharpe": -0.009,
+              "vol_pct": 6.83,
+              "max_drawdown_pct": -5.09,
+              "hit_rate_monthly_pct": 8.3,
+              "days": 253,
+              "turnover_per_year": 3.99
+            },
+            "2021": {
+              "total_return_pct": 5.69,
+              "cagr_pct": 5.69,
+              "sharpe": 1.538,
+              "vol_pct": 3.64,
+              "max_drawdown_pct": -0.1,
+              "hit_rate_monthly_pct": 25.0,
+              "days": 252,
+              "turnover_per_year": 6.0
+            },
+            "2022": {
+              "total_return_pct": 0.0,
+              "cagr_pct": 0.0,
+              "sharpe": 0.0,
+              "vol_pct": 0.0,
+              "max_drawdown_pct": 0.0,
+              "hit_rate_monthly_pct": 0.0,
+              "days": 251,
+              "turnover_per_year": 0.0
+            },
+            "2023": {
+              "total_return_pct": 1.1,
+              "cagr_pct": 1.1,
+              "sharpe": 1.19,
+              "vol_pct": 0.93,
+              "max_drawdown_pct": -0.1,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 250,
+              "turnover_per_year": 4.03
+            },
+            "2024": {
+              "total_return_pct": 0.82,
+              "cagr_pct": 0.82,
+              "sharpe": 0.643,
+              "vol_pct": 1.28,
+              "max_drawdown_pct": -0.72,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 252,
+              "turnover_per_year": 8.0
+            },
+            "2025": {
+              "total_return_pct": 0.0,
+              "cagr_pct": 0.0,
+              "sharpe": 0.0,
+              "vol_pct": 0.0,
+              "max_drawdown_pct": 0.0,
+              "hit_rate_monthly_pct": 0.0,
+              "days": 250,
+              "turnover_per_year": 0.0
+            },
+            "2026": {
+              "total_return_pct": 1.11,
+              "cagr_pct": 1.15,
+              "sharpe": 0.305,
+              "vol_pct": 4.02,
+              "max_drawdown_pct": -2.46,
+              "hit_rate_monthly_pct": 16.7,
+              "days": 243,
+              "turnover_per_year": 6.22
+            }
+          },
+          "beats_benchmark_total": false,
+          "folds_beating_benchmark": 1
+        }
+      },
+      "fold_years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    }
+  }
+}
