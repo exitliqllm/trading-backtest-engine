@@ -29,17 +29,24 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python bnf/backtest.py
 ```
 
-There is no test suite — this is a research backtest, not a library.
-Before opening a PR, re-run the engine you changed end to end and paste
-the headline line (system vs buy-and-hold, trades) into the PR
-description, noting that a fresh data window shifts the numbers.
+Run the unit tests and the offline example before opening a PR (CI runs
+the same on Python 3.11 and 3.12):
+
+```bash
+.venv/bin/python tests/test_walkforward.py
+python3 examples/offline_demo.py
+```
+
+If you changed an engine, also re-run it end to end and paste the
+headline line (system vs buy-and-hold, trades) into the PR description,
+noting that a fresh data window shifts the numbers.
 
 ## Good first issues
 
 Issues labelled `good first issue` are small and scoped, for example:
-a fetch option for a new ticker universe, an IS-vs-OOS table in the
-README, or a documented smoke run against `data/sample.csv` (synthetic
-format sample only — never report results from it).
+a fetch option for a new ticker universe, an IS-vs-OOS table generated
+from the committed results JSON, or extra unit tests for the
+walk-forward weight constructors.
 
 ## Pull requests
 
