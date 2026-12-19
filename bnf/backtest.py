@@ -1,20 +1,20 @@
 """BNF risk-management system — backtest on real Yahoo Finance OHLC data.
 
-Reel: instagram.com/reel/DgXX94Jxvk_ — @tradinggaintg (Faizan Khan),
-posted 2026-11-30. Takashi Kotegawa (BNF) story, 4 rules:
+A published 4-rule risk overlay, popularly associated with the
+Japanese trader Takashi Kotegawa (BNF):
   1. Trade with only 50% of capital, keep 50% as backup.
   2. Max loss per day = 2%. Hit it, close the screen.
   3. Position sizing: Quantity = Daily loss / Stop loss (per share).
   4. Risk:reward 1:3. Lose 10 points, make 30.
 
-What the reel does NOT give: any entry signal. A risk system alone
+What the overlay does NOT give: any entry signal. A risk system alone
 cannot be backtested — you need a rule for WHEN to buy. So this test
 uses a simple, mechanical, fully disclosed trend entry (below) and
 tests the RISK rules under it. It does NOT claim BNF used this entry.
 Any edge (or lack of it) here comes from entry + risk rules together.
 
 Implemented system (primary variant, "BNF-4/12"):
-  Capital per ticker: Rs 100,000 (reel example), tested independently
+  Capital per ticker: Rs 100,000, tested independently
     per ticker, 1 position at a time per ticker. A real single Rs 1L
     account cannot run all 5 tickers at once at Rs 50k each — the
     per-ticker view tests the rules, not a runnable Rs 1L portfolio.
@@ -28,7 +28,7 @@ Implemented system (primary variant, "BNF-4/12"):
     position — double the 50% cap. 4% is the *minimum* stop that lets
     Rules 1+2+3 hold simultaneously on a Rs 50k position
     (50,000 x 4% = 2,000). Variant "tight-2/6" (stop 2%, target 6%)
-    is run to show what happens when the reel's rules are taken
+    is run to show what happens when the overlay rules are taken
     literally with a tighter stop: the 50% cap binds and real risk
     per trade falls to ~Rs 1,000.
   Entry (disclosed, not BNF's): at the close, Close > SMA20 > SMA50.

@@ -8,9 +8,11 @@ and nothing here is a recommendation to trade any security or strategy.**
 These backtests were built to test claims, not to sell a system. The
 scoreboard is mostly negative, and it is published that way on purpose:
 
-- **BNF risk system (`bnf/`)** — the 4 risk rules from a viral reel, tested
-  with a disclosed trend entry (Close > SMA20 > SMA50; the reel gives no
-  entry signal) on 5 NSE large caps, 2021-12-01 to 2026-11-30, 1,235 rows
+- **Risk-overlay system (`bnf/`)** — a published 4-rule risk overlay
+  (50% deploy cap, 2% daily loss budget, position sizing from the daily
+  budget, 1:3 stop/target), tested with a disclosed trend entry
+  (Close > SMA20 > SMA50; the overlay itself specifies no entry signal)
+  on 5 NSE large caps, 2021-12-01 to 2026-11-30, 1,235 rows
   each: **−6.63% vs +18.37% buy-and-hold, 232 trades**, 44.4% wins,
   expectancy −0.073R, only 3 of 232 trades hit the 1:3 target. The system
   also loses before fees (−2.06% with no fees). Risk rules cap losses; they

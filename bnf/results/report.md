@@ -1,22 +1,22 @@
 # BNF risk system — backtest on real market data
 
-Reel: https://www.instagram.com/reel/DgXX94Jxvk_/
-Creator: @tradinggaintg (Faizan Khan | TradingGain, verified, 16,920 followers)
-Posted: 2026-11-30. 69,093 likes, 351 comments, 86 seconds.
-Caption story: Takashi Kotegawa (BNF) started with about ₹12 lakh and built
-it into roughly ₹1,300 crore. Biggest weapon: risk management.
+This report tests a published 4-rule risk overlay, popularly
+associated with the Japanese trader Takashi Kotegawa (BNF), on real
+market data. The question is narrow: do the risk rules create an edge
+under a disclosed, mechanical entry?
 
-## The 4 rules in the reel
+## The 4 risk-overlay rules
 
 1. Trade with only 50% of your capital. Keep the other 50% as backup.
 2. Max loss per day = 2%. Hit it, close the screen.
 3. Position sizing: Quantity = Daily loss ÷ Stop loss (per share).
 4. Risk:reward 1:3. Lose 10 points, make 30.
 
-Reel claim: "On a ₹1 lakh account, even with 15 losing days out of 30,
-this math can still end in profit."
+A common claim for this style of system is that on a ₹1 lakh account,
+even with 15 losing days out of 30, the math can still end in profit.
+That claim is checked against real prices below.
 
-## What the reel does NOT give
+## What the overlay does NOT give
 
 No entry signal. Risk rules alone cannot be backtested — you need a rule
 for *when* to buy. This build uses a simple, mechanical, fully disclosed
@@ -38,7 +38,7 @@ No lookahead. 1 position at a time per ticker.
 - Rule 4: stop = entry − 4%, target = entry + 12% (1:3).
   Why 4%? With a 2% stop, risking ₹2,000 needs a ₹100,000 position —
   double the 50% cap. 4% is the *minimum* stop that lets Rules 1+2+3
-  hold at the same time (₹50,000 × 4% = ₹2,000). The reel's rules as
+  hold at the same time (₹50,000 × 4% = ₹2,000). The overlay rules as
   literally stated are mutually inconsistent with a tight stop.
   A "tight 2/6" variant (stop 2%, target 6%) is run to show that.
 - Exits: intraday from daily OHLC, stop first if both hit the same day;
@@ -74,9 +74,9 @@ Per ticker (system vs buy-and-hold):
 - INFY: −9.96% vs −33.07%, 44 trades, 50.0% wins (system beat B&H here, still lost)
 - SBIN: +4.67% vs +115.43%, 57 trades, 43.9% wins (only profitable ticker, far behind B&H)
 
-## Why the reel's math does not survive contact with real prices
+## Why the 15/15 math does not survive contact with real prices
 
-The reel's 15-win / 15-loss example is arithmetic, not a backtest:
+The 15-win / 15-loss example is arithmetic, not a backtest:
 15 × ₹6,000 − 15 × ₹2,000 = +₹60,000. That assumes every win pays
 the full 3R (+₹6,000) and every loss costs exactly 1R (−₹2,000).
 
@@ -113,7 +113,7 @@ deployed.
   lose per trade and per day. They do not create an edge on their own.
 - With a plain trend entry on large-cap Indian stocks, the system
   **loses money: −6.63% vs +18.37% buy-and-hold**, expectancy −0.073R.
-- The reel's "15 losses out of 30 still profitable" claim is true
+- The "15 losses out of 30 still profitable" claim is true
   *only* if every win is a full 3R win. In real data, wins averaged
   ~1R, so a 44% win rate still lost money.
 - Do not trade this with real money on this entry. If you want to
@@ -132,8 +132,8 @@ deployed.
 - BNF's reported style was buying stocks that had fallen sharply,
   20–35% below their 25-day moving average, and selling the rebound
   within days — mean-reversion, the opposite of the trend entry
-  tested here. The reel's 4 rules are the creator's distillation;
-  they are not documented as BNF's own rule set.
+  tested here. The 4 rules are a popular distillation of risk
+  discipline; they are not documented as BNF's own rule set.
 - Sources: Plain Investor, Ultima Markets, Equation Series profiles
   of Kotegawa (search, 2026-12-01). All figures press-reported /
   self-reported, unaudited.
