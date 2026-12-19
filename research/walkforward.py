@@ -186,7 +186,10 @@ def metrics(daily: pd.Series, turnover: pd.Series | None = None) -> dict:
     vol = float(daily.std() * np.sqrt(252))
     sharpe = float(daily.mean() / daily.std() * np.sqrt(252)) if daily.std() > 0 else 0.0
     max_dd = float((equity / equity.cummax() - 1).min())
-    monthly = (1 + daily).resample("M").prod() - 1
+    try:  # pandas >= 2.2 renamed the month-end alias "M" -> "ME"
+        monthly = (1 + daily).resample("ME").prod() - 1
+    except ValueError:
+        monthly = (1 + daily).resample("M").prod() - 1
     out = {
         "total_return_pct": round(total * 100, 2),
         "cagr_pct": round(cagr * 100, 2),
