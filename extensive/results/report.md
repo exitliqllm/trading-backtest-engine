@@ -1,11 +1,8 @@
-# Trading engine — extensive backtest, all best methods
+# Trading engine — extensive backtest
 
-Pat's follow-up, 2026-12-01: "Not just this method use all the best
-methods available … build the engine and backtest backtest extensively."
-
-This is that engine, plus a second, narrower controlled engine that
-was built in parallel on the original 5-stock / 5-year data (see
-`bnf/` Addendum 2). Both engines
+This is the extensive engine, plus a second, narrower controlled
+engine on the original 5-stock / 5-year data (see `bnf/`
+Addendum 2). Both engines
 agree on the headline — read both, they test different things.
 
 ## What "best methods" means here

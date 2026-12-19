@@ -1,8 +1,8 @@
 """Multi-strategy trading engine — extensive backtest on real Yahoo OHLC.
 
-Scope: Pat asked 2026-12-01, after the single-method BNF backtest
-(-6.63% vs +18.37% buy-and-hold), to "use all the best methods
-available" and backtest extensively. This is that engine.
+Scope: after the single-method BNF backtest (-6.63% vs +18.37%
+buy-and-hold), this engine tests the main published methods
+side by side on the same data.
 
 What "best methods" means here — a curated set of canonical,
 published, reproducible methods, NOT a secret edge, NOT optimised

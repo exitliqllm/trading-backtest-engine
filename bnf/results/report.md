@@ -163,10 +163,9 @@ dip-buying winners more than it saved. Sample is far too small
 (21 trades) to trust. Full trade list in mean_reversion.py output,
 results/mean_reversion.json.
 
-## Addendum 2 — Multi-strategy engine, Pat's follow-up 2026-12-01
+## Addendum 2 — Multi-strategy engine
 
-"Not just this method use all the best methods available … build the
-engine and backtest backtest extensively." Engine: engine.py — one
+Engine: engine.py — one
 risk overlay (BNF 4%/12%, 10d hold, fees), 7 entry families + 2
 no-stop controls, same data, trades split in-sample 2022–24 vs
 out-of-sample 2025–26. Results, combined ₹500k, vs buy-and-hold +18.37%:

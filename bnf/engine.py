@@ -1,8 +1,7 @@
 """Multi-strategy engine — same risk rules, different entries, same real data.
 
-Pat's follow-up (2026-12-01): "Not just this method use all the best
-methods available use all the best methods available for trading and
-build the engine and backtest backtest extensively."
+Motivation: compare the main published entry methods under one
+risk overlay, on the same data, instead of testing a single rule.
 
 What this is: one engine, one risk overlay, many entry families, all
 run on the SAME data (Yahoo OHLC, 5 NSE large caps, 2021-12-01 to
