@@ -1,4 +1,4 @@
-"""BNF risk-management system — backtest on real Yahoo Finance OHLC data.
+"""BNF risk-management system, backtest on real Yahoo Finance OHLC data.
 
 A published 4-rule risk overlay, popularly associated with the
 Japanese trader Takashi Kotegawa (BNF):
@@ -8,7 +8,7 @@ Japanese trader Takashi Kotegawa (BNF):
   4. Risk:reward 1:3. Lose 10 points, make 30.
 
 What the overlay does NOT give: any entry signal. A risk system alone
-cannot be backtested — you need a rule for WHEN to buy. So this test
+cannot be backtested, you need a rule for WHEN to buy. So this test
 uses a simple, mechanical, fully disclosed trend entry (below) and
 tests the RISK rules under it. It does NOT claim BNF used this entry.
 Any edge (or lack of it) here comes from entry + risk rules together.
@@ -16,7 +16,7 @@ Any edge (or lack of it) here comes from entry + risk rules together.
 Implemented system (primary variant, "BNF-4/12"):
   Capital per ticker: Rs 100,000, tested independently
     per ticker, 1 position at a time per ticker. A real single Rs 1L
-    account cannot run all 5 tickers at once at Rs 50k each — the
+    account cannot run all 5 tickers at once at Rs 50k each, the
     per-ticker view tests the rules, not a runnable Rs 1L portfolio.
   Rule 1: position value <= Rs 50,000.
   Rule 2: daily loss budget = 2% of Rs 100,000 = Rs 2,000. A stop-out
@@ -25,7 +25,7 @@ Implemented system (primary variant, "BNF-4/12"):
                            50_000 / entry_price)).
   Rule 4: stop = entry - 4%, target = entry + 12% (1:3).
     Why 4%? With a 2% stop, risking Rs 2,000 needs a Rs 100,000
-    position — double the 50% cap. 4% is the *minimum* stop that lets
+    position, double the 50% cap. 4% is the *minimum* stop that lets
     Rules 1+2+3 hold simultaneously on a Rs 50k position
     (50,000 x 4% = 2,000). Variant "tight-2/6" (stop 2%, target 6%)
     is run to show what happens when the overlay rules are taken
@@ -34,7 +34,7 @@ Implemented system (primary variant, "BNF-4/12"):
   Entry (disclosed, not BNF's): at the close, Close > SMA20 > SMA50.
     Enter at NEXT day's open. No lookahead: SMA uses closes up to
     today only.
-  Exits (intraday, from daily OHLC — conservative): each day after
+  Exits (intraday, from daily OHLC, conservative): each day after
     entry, if Low <= stop -> exit at stop; elif High >= target ->
     exit at target. If both hit the same day, stop is assumed first.
     Else if held 10 trading days -> exit at that day's close.
@@ -44,13 +44,13 @@ Implemented system (primary variant, "BNF-4/12"):
     is run to isolate the fee drag.
   No dividends, no slippage beyond the stop-at-stop assumption,
   no taxes, no overnight gap beyond OHLC (a gap below the stop
-  exits at the day's OPEN if open < stop — handled in code).
+  exits at the day's OPEN if open < stop, handled in code).
 
 Benchmark: buy-and-hold, Rs 100,000 at first evaluated close, held
 to last close, same ticker, no fees.
 
 Output: results/summary.json, results/trades.csv, results/report.md
-Data: results are only as real as the Yahoo download — every run
+Data: results are only as real as the Yahoo download, every run
 saves the raw OHLC CSVs under data/ and records rows/source/dates.
 If Yahoo fails, the run FAILS LOUDLY. No demo / synthetic data.
 """
@@ -261,9 +261,9 @@ def main():
                          "win_rate_pct": round(100 * total_wins / total_trades, 1) if total_trades else 0.0,
                          "total_fees": round(sum(r["total_fees"] for r in results), 2)}}
         c = summary["variants"][name]["combined"]
-        print(f"{name}: final Rs {c['final']:,.0f} ({c['return_pct']:+.2f}%) "
-              f"vs B&H Rs {c['buy_hold_final']:,.0f} ({c['buy_hold_return_pct']:+.2f}%) | "
-              f"{c['total_trades']} trades, {c['win_rate_pct']}% wins, fees Rs {c['total_fees']:,.0f}", flush=True)
+        print(f"{name}: final Rs {c['final']:.0f} ({c['return_pct']:+.2f}%) "
+              f"vs B&H Rs {c['buy_hold_final']:.0f} ({c['buy_hold_return_pct']:+.2f}%) | "
+              f"{c['total_trades']} trades, {c['win_rate_pct']}% wins, fees Rs {c['total_fees']:.0f}", flush=True)
 
     with open(os.path.join(RES_DIR, "summary.json"), "w") as f:
         json.dump(summary, f, indent=2)

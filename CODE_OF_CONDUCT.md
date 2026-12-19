@@ -3,8 +3,8 @@
 ## Our pledge
 
 We want this project to be a welcoming place to do honest, reproducible
-research. Everyone who participates — in issues, pull requests, and
-discussions — is expected to be respectful and constructive.
+research. Everyone who participates, in issues, pull requests, and
+discussions, is expected to be respectful and constructive.
 
 ## Expected behavior
 

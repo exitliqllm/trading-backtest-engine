@@ -7,7 +7,7 @@ labels: enhancement
 ## Hypothesis
 
 <!-- What do you expect to happen, stated before running anything?
-     Canonical parameters only — no per-ticker tuning. -->
+     Canonical parameters only, no per-ticker tuning. -->
 
 ## Setup
 
@@ -19,5 +19,5 @@ labels: enhancement
 ## Done when
 
 <!-- The result is published in a report + JSON summary with in-sample
-     and out-of-sample reported separately — including if it loses to
+     and out-of-sample reported separately, including if it loses to
      buy-and-hold. Paper only, not financial advice. -->

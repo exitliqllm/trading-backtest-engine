@@ -17,7 +17,7 @@
 - [ ] If a method changed: parameters were stated before running,
       in-sample and out-of-sample are reported separately, and the
       result is benchmarked against buy-and-hold on the same tickers
-      and dates — even if it loses.
+      and dates, even if it loses.
 - [ ] If a published number changed: the matching `results/report.md`
       is updated in this PR and the reason is explained above.
 - [ ] No lookahead: signals use data up to today's close; entries

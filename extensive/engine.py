@@ -1,10 +1,10 @@
-"""Multi-strategy trading engine — extensive backtest on real Yahoo OHLC.
+"""Multi-strategy trading engine, extensive backtest on real Yahoo OHLC.
 
 Scope: after the single-method BNF backtest (-6.63% vs +18.37%
 buy-and-hold), this engine tests the main published methods
 side by side on the same data.
 
-What "best methods" means here — a curated set of canonical,
+What "best methods" means here, a curated set of canonical,
 published, reproducible methods, NOT a secret edge, NOT optimised
 to fit this dataset:
   S1 bnf_trend_4_12   BNF risk rules + SMA20>50 trend (baseline, prev build)
@@ -33,7 +33,7 @@ Risk sizing, all single-ticker runs:
   - Fees 0.10% per side (0.20% round trip). No dividends, no slippage
     beyond stop-at-stop / gap-at-open. Yahoo closes are NOT dividend
     adjusted, so buy-and-hold total return is understated for
-    dividend payers — that biases AGAINST buy-and-hold, in the
+    dividend payers, that biases AGAINST buy-and-hold, in the
     strategies' favour, and is stated, not hidden.
   - Entries: signal at close day t, enter next day open t+1. No lookahead.
   - Exits: intraday from daily OHLC, stop first if stop and target
@@ -48,7 +48,7 @@ last row):
 Warm-up 200 trading days (SMA200). Evaluated from ~Sep 2017.
 In-sample / out-of-sample split: 2024-01-01. IS = trades exiting
 before 2024-01-01, OOS = on/after. Parameters were chosen BEFORE
-running (canonical textbook values), not fitted to IS — the split is
+running (canonical textbook values), not fitted to IS, the split is
 still reported so a strategy that only works IS is visible.
 
 Metrics per run: total return, CAGR, Sharpe (rf=0, daily), Sortino,
@@ -56,7 +56,7 @@ max drawdown, Calmar, win rate, profit factor, expectancy (R),
 avg win / avg loss, trades, fees. Combined per strategy+universe
 is the equal-capital sum across tickers in that universe.
 
-If Yahoo fails for a ticker, the run FAILS for that ticker — no
+If Yahoo fails for a ticker, the run FAILS for that ticker, no
 synthetic/demo data anywhere.
 """
 from __future__ import annotations
@@ -311,7 +311,7 @@ def metrics(equity, capital, trades, freq="daily"):
     """freq='daily': annualise with sqrt(252), years=len/252.
     freq='monthly': annualise with sqrt(12), years from actual dates.
     Monthly Sharpe/CAGR were previously inflated by treating monthly
-    points as daily — fixed 2026-12-01."""
+    points as daily, fixed 2026-12-01."""
     vals = np.array([v for _, v in equity], dtype=float)
     if len(vals) < 2:
         return {}
@@ -403,7 +403,7 @@ def run_rotation(universe_df: dict, capital: float):
         top3 = [t for _, t in ranked[:3]]
         # Sell all at month-end close, net of 0.10% sell fee, then buy
         # top-3 at the SAME month-end close (academic month-end execution;
-        # in real life you would trade at the next open — this is a
+        # in real life you would trade at the next open: this is a
         # stated approximation, not a live fill). Buy fee 0.10% per side.
         sell_value = sum(sh * closes[t][me] for t, sh in holdings.items())
         cash = cash + sell_value * (1 - FEE)
@@ -480,7 +480,7 @@ def main():
             comb_final = sum(m["final_cash"] for m in per_ticker)
             comb_cap = capital * len(tickers)
             # combined equity curve (mean of normalised)
-            # align by date (all same calendar per universe except US/India holidays differ slightly — use first ticker dates, interpolate by last value)
+            # align by date (all same calendar per universe except US/India holidays differ slightly: use first ticker dates, interpolate by last value)
             comb_eq = []
             for idx, (d, _) in enumerate(eq_by_ticker[0]):
                 vals = []
@@ -524,7 +524,7 @@ def main():
         uni["strategies"]["BENCH_buy_hold"] = {"per_ticker": bh_per, "combined": bh_cm}
         print(f" BENCH_buy_hold: {bh_comb:+.2f}% CAGR {bh_cm.get('cagr_pct')}% "
               f"Sharpe {bh_cm.get('sharpe')} MaxDD {bh_cm.get('max_drawdown_pct')}%", flush=True)
-        # rotation — monthly metrics (sqrt(12), CAGR from actual dates)
+        # rotation: monthly metrics (sqrt(12), CAGR from actual dates)
         rtrades, req, rfinal = run_rotation(dfs, capital * len(tickers))
         rmetrics = metrics(req, capital * len(tickers), [], freq="monthly")
         rmetrics["final_cash"] = round(float(rfinal), 2)

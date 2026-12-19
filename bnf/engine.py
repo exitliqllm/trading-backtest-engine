@@ -1,4 +1,4 @@
-"""Multi-strategy engine — same risk rules, different entries, same real data.
+"""Multi-strategy engine, same risk rules, different entries, same real data.
 
 Motivation: compare the main published entry methods under one
 risk overlay, on the same data, instead of testing a single rule.
@@ -202,7 +202,7 @@ def main():
             "per_ticker": [{k: v for k, v in p.items() if k != "trades"} for p in per],
         }
         print(f"{strat:16} ret {(tot_final/500000-1)*100:+6.2f}%  trades {tot_tr:3} win% {100*tot_w/max(1,tot_tr):4.1f}  "
-              f"IS Rs {tot_is:+9,.0f}  OOS Rs {tot_oos:+9,.0f}", flush=True)
+              f"IS Rs {tot_is:+9.0f}  OOS Rs {tot_oos:+9.0f}", flush=True)
     with open(os.path.join(bt.RES_DIR, "engine_results.json"), "w") as f:
         json.dump({"run_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
                    "note": "Same data, same risk overlay, different entries. Buy-and-hold combined +18.37%.",

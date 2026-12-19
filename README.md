@@ -12,19 +12,19 @@ no costs, parameters fitted to the same data that "proves" them. This
 repo does the opposite. It takes published/canonical rules, fixes their
 parameters *before* running, charges costs, benchmarks everything
 against buy-and-hold on the same tickers and dates, reports
-out-of-sample folds separately — and publishes the scoreboard even when
+out-of-sample folds separately, and publishes the scoreboard even when
 (it usually does) the rule loses.
 
 ## The honest verdict, up front
 
 - **US momentum rotation** is the only hypothesis that ever beats
   buy-and-hold, and only over the full period: top-3/126d **+1,032% vs
-  +539%** at 10 bps/side in the walk-forward run — but it **lagged in
-  2024–2026** (+92.1% vs +102.7%), holds roughly one-third of the
+  +539%** at 10 bps/side in the walk-forward run, but it **lagged in
+  2024-2026** (+92.1% vs +102.7%), holds roughly one-third of the
   portfolio per name, and rides 10 survivorship-selected mega caps in a
   historic bull market.
 - **India: nothing beats buy-and-hold.** Every strategy, every variant.
-- **Mean reversion is dead** — RSI(2) with a regime filter has no edge
+- **Mean reversion is dead**: RSI(2) with a regime filter has no edge
   in any universe, at any cost level.
 - **Trend + volatility targeting** roughly halves drawdown everywhere
   at the cost of most of the return. Risk control, not alpha.
@@ -40,7 +40,7 @@ else is published as a negative result.
 ## 30-second quickstart (offline, no installs)
 
 The included sample is synthetic, so this only proves the plumbing
-runs — it is not a market result:
+runs, it is not a market result:
 
 ```bash
 # clone this repository, then:
@@ -71,9 +71,9 @@ Dec 2026 run ([full report](research/results/walkforward_report.md),
 Evaluation from 2017-12-19 after a 252-day warmup, data to 2026-12-18,
 costs 10 bps/side, signals at close *t* applied from *t+1*. Benchmark
 is equal-weight buy-and-hold, never rebalanced. "Folds > bench" counts
-calendar test years 2020–2026 beating the benchmark.
+calendar test years 2020-2026 beating the benchmark.
 
-### India — benchmark buy-and-hold +163.68% (CAGR 11.63%, Sharpe 0.713, maxDD −36.97%)
+### India: benchmark buy-and-hold +163.68% (CAGR 11.63%, Sharpe 0.713, maxDD −36.97%)
 
 | Strategy | Total | CAGR | Sharpe | maxDD | Folds > bench |
 |---|---:|---:|---:|---:|---:|
@@ -83,9 +83,9 @@ calendar test years 2020–2026 beating the benchmark.
 | trend_vol10 | +55.16% | 5.11% | 0.601 | −17.68% | 0/7 |
 | rsi2_regime | +0.30% | 0.03% | 0.041 | −13.25% | 1/7 |
 
-Momentum worked 2020–2023 and failed 2024–2026 (−6.7% vs +6.8%).
+Momentum worked 2020-2023 and failed 2024-2026 (−6.7% vs +6.8%).
 
-### US — benchmark buy-and-hold +538.88% (CAGR 22.95%, Sharpe 0.886, maxDD −36.91%)
+### US: benchmark buy-and-hold +538.88% (CAGR 22.95%, Sharpe 0.886, maxDD −36.91%)
 
 | Strategy | Total | CAGR | Sharpe | maxDD | Folds > bench |
 |---|---:|---:|---:|---:|---:|
@@ -95,10 +95,10 @@ Momentum worked 2020–2023 and failed 2024–2026 (−6.7% vs +6.8%).
 | trend_vol10 | +115.06% | 8.91% | 0.928 | −13.88% | 2/7 |
 | rsi2_regime | +9.63% | 1.03% | 0.193 | −10.09% | 2/7 |
 
-Full-period win, recent-period lag: in 2024–2026 top-3 momentum
+Full-period win, recent-period lag: in 2024-2026 top-3 momentum
 returned +92.1% vs +102.7% for buy-and-hold.
 
-### ETF — benchmark buy-and-hold +127.52% (CAGR 9.59%, Sharpe 0.673, maxDD −26.65%)
+### ETF: benchmark buy-and-hold +127.52% (CAGR 9.59%, Sharpe 0.673, maxDD −26.65%)
 
 | Strategy | Total | CAGR | Sharpe | maxDD | Folds > bench |
 |---|---:|---:|---:|---:|---:|
@@ -122,20 +122,20 @@ the verdict above.
 
 - **No lookahead.** Signals use data up to close *t* and are applied
   from *t+1* (unit-tested: a last-day signal earns nothing). The older
-  extensive engine rebalances at the close — an academic approximation,
+  extensive engine rebalances at the close, an academic approximation,
   flagged in its report; real execution would be the next open.
 - **Fixed parameters.** Hypotheses and canonical parameter values were
   chosen before running. No per-ticker tuning, no fitting inside any
   fold. If you tune a parameter, the contribution rules require showing
   the untuned result beside it.
 - **Costs.** Charged on turnover at 10 bps/side headline, with
-  sensitivity at 0/10/25/50 bps. Momentum turnover is 3.6–9.6×/year, so
+  sensitivity at 0/10/25/50 bps. Momentum turnover is 3.6-9.6×/year, so
   costs matter but do not flip the US result (+1,112% / +1,032% /
   +922% / +761%); they do erase marginal ones (India top-5 falls below
   its benchmark at every cost level above zero).
-- **Folds.** Rolling 3-year train / 1-year test; test years 2020–2026
+- **Folds.** Rolling 3-year train / 1-year test; test years 2020-2026
   reported per strategy. Parameters are fixed, so folds measure
-  stability — they select nothing.
+  stability, they select nothing.
 - **Benchmarks.** Equal-weight buy-and-hold (initial equal weight,
   never rebalanced) and cash at 0%, same tickers and dates.
 - **Verification.** The walk-forward pipeline was run twice and the
@@ -163,7 +163,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 `fetch_data.py` uses the Yahoo Finance v8 chart endpoint, writes
 `date,open,high,low,close,volume` CSVs, and fails loudly if Yahoo
-returns too few rows — there is no synthetic-data fallback. Downloaded
+returns too few rows, there is no synthetic-data fallback. Downloaded
 CSVs are gitignored; please do not commit them. Re-running today
 fetches a shifted window, so your numbers will differ slightly from the
 published Dec 2026 reports. That is expected, and it is why the
@@ -184,12 +184,12 @@ engine overwrites its `results/` summaries and writes large
 | `bnf/engine.py`, `bnf/mean_reversion.py` | Controlled follow-ups with in-sample vs out-of-sample splits |
 | `tests/test_walkforward.py` | Unit tests on synthetic data (no market data needed) |
 | `fetch_data.py` | Downloads the Yahoo Finance daily OHLC the engines expect |
-| `data/sample.csv` | Tiny **synthetic** format sample — not market data, not usable for results |
+| `data/sample.csv` | Tiny **synthetic** format sample, not market data, not usable for results |
 
 ## Limitations, plainly
 
 - **Survivorship bias.** Universes are today's large caps. Companies
-  that died or shrank out are missing, which flatters every strategy —
+  that died or shrank out are missing, which flatters every strategy,
   especially concentrated US momentum.
 - **Dividends excluded.** Yahoo closes here are not dividend-adjusted,
   which understates buy-and-hold total return and biases comparisons
@@ -202,7 +202,7 @@ engine overwrites its `results/` summaries and writes large
   first if both stop and target hit the same day). No slippage beyond
   the bps proxy, no spreads beyond it, no market impact, no taxes.
 - **Regime dependence.** The one winning method is concentrated and
-  bull-market-exposed, and it already lagged in 2024–2026. Past
+  bull-market-exposed, and it already lagged in 2024-2026. Past
   backtest performance, paper or otherwise, does not predict future
   returns.
 
@@ -227,5 +227,5 @@ loses.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Market data remains subject to its
+MIT, see [LICENSE](LICENSE). Market data remains subject to its
 provider's terms; this license covers the code and reports in this repo.
