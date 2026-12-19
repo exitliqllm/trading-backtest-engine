@@ -1,0 +1,1016 @@
+{
+  "run_at": "2026-12-02T01:10:30",
+  "note": "Same data, same risk overlay, different entries. Buy-and-hold combined +18.37%.",
+  "strategies": {
+    "trend": {
+      "use_risk_overlay": true,
+      "combined_return_pct": -6.63,
+      "combined_final": 466834.8,
+      "total_trades": 232,
+      "total_wins": 103,
+      "win_rate_pct": 44.4,
+      "is_pnl_total": -20969.97,
+      "oos_pnl_total": -12195.33,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "trend",
+          "signals": 43,
+          "trade_count": 43,
+          "wins": 20,
+          "win_rate_pct": 46.5,
+          "final_cash": 95821.42,
+          "return_pct": -4.18,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 1532.03,
+          "avg_loss": -1513.88,
+          "is_pnl": -2796.92,
+          "oos_pnl": -1381.66,
+          "exits": {
+            "time-10d": 29,
+            "stop": 11,
+            "gap-stop": 2,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "trend",
+          "signals": 36,
+          "trade_count": 36,
+          "wins": 14,
+          "win_rate_pct": 38.9,
+          "final_cash": 87977.78,
+          "return_pct": -12.02,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1661.0,
+          "avg_loss": -1603.47,
+          "is_pnl": -5734.8,
+          "oos_pnl": -6287.43,
+          "exits": {
+            "gap-stop": 2,
+            "stop": 11,
+            "time-10d": 22,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "trend",
+          "signals": 52,
+          "trade_count": 52,
+          "wins": 22,
+          "win_rate_pct": 42.3,
+          "final_cash": 88322.28,
+          "return_pct": -11.68,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 1660.84,
+          "avg_loss": -1607.21,
+          "is_pnl": -10183.62,
+          "oos_pnl": -1494.13,
+          "exits": {
+            "stop": 15,
+            "time-10d": 33,
+            "gap-stop": 3,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "trend",
+          "signals": 44,
+          "trade_count": 44,
+          "wins": 22,
+          "win_rate_pct": 50.0,
+          "final_cash": 90040.49,
+          "return_pct": -9.96,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1520.73,
+          "avg_loss": -1973.43,
+          "is_pnl": -1536.62,
+          "oos_pnl": -8422.91,
+          "exits": {
+            "time-10d": 26,
+            "stop": 12,
+            "gap-stop": 5,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "trend",
+          "signals": 57,
+          "trade_count": 57,
+          "wins": 25,
+          "win_rate_pct": 43.9,
+          "final_cash": 104672.83,
+          "return_pct": 4.67,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2066.88,
+          "avg_loss": -1468.72,
+          "is_pnl": -718.01,
+          "oos_pnl": 5390.8,
+          "exits": {
+            "stop": 12,
+            "time-10d": 38,
+            "target": 2,
+            "gap-stop": 4,
+            "end": 1
+          }
+        }
+      ]
+    },
+    "dip10": {
+      "use_risk_overlay": true,
+      "combined_return_pct": 1.86,
+      "combined_final": 509311.78,
+      "total_trades": 21,
+      "total_wins": 11,
+      "win_rate_pct": 52.4,
+      "is_pnl_total": 6332.93,
+      "oos_pnl_total": 2978.85,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "dip10",
+          "signals": 0,
+          "trade_count": 0,
+          "wins": 0,
+          "win_rate_pct": 0.0,
+          "final_cash": 100000.0,
+          "return_pct": 0.0,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 0.0,
+          "avg_loss": 0.0,
+          "is_pnl": 0,
+          "oos_pnl": 0,
+          "exits": {}
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "dip10",
+          "signals": 2,
+          "trade_count": 2,
+          "wins": 2,
+          "win_rate_pct": 100.0,
+          "final_cash": 100976.42,
+          "return_pct": 0.98,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 488.2,
+          "avg_loss": 0.0,
+          "is_pnl": 0,
+          "oos_pnl": 976.41,
+          "exits": {
+            "time-10d": 2
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "dip10",
+          "signals": 4,
+          "trade_count": 4,
+          "wins": 1,
+          "win_rate_pct": 25.0,
+          "final_cash": 99569.82,
+          "return_pct": -0.43,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 5832.97,
+          "avg_loss": -2087.72,
+          "is_pnl": 1651.49,
+          "oos_pnl": -2081.68,
+          "exits": {
+            "target": 1,
+            "stop": 3
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "dip10",
+          "signals": 9,
+          "trade_count": 9,
+          "wins": 3,
+          "win_rate_pct": 33.3,
+          "final_cash": 97381.08,
+          "return_pct": -2.62,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 2917.53,
+          "avg_loss": -1895.25,
+          "is_pnl": -6225.35,
+          "oos_pnl": 3606.45,
+          "exits": {
+            "stop": 4,
+            "time-10d": 4,
+            "gap-stop": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "dip10",
+          "signals": 6,
+          "trade_count": 6,
+          "wins": 5,
+          "win_rate_pct": 83.3,
+          "final_cash": 111384.46,
+          "return_pct": 11.38,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2706.98,
+          "avg_loss": -2150.42,
+          "is_pnl": 10906.79,
+          "oos_pnl": 477.67,
+          "exits": {
+            "target": 1,
+            "time-10d": 4,
+            "gap-stop": 1
+          }
+        }
+      ]
+    },
+    "breakout20": {
+      "use_risk_overlay": true,
+      "combined_return_pct": 0.6,
+      "combined_final": 503005.53,
+      "total_trades": 158,
+      "total_wins": 70,
+      "win_rate_pct": 44.3,
+      "is_pnl_total": 10220.86,
+      "oos_pnl_total": -7215.32,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "breakout20",
+          "signals": 28,
+          "trade_count": 28,
+          "wins": 11,
+          "win_rate_pct": 39.3,
+          "final_cash": 104056.95,
+          "return_pct": 4.06,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 2420.42,
+          "avg_loss": -1327.51,
+          "is_pnl": 5225.26,
+          "oos_pnl": -1168.31,
+          "exits": {
+            "time-10d": 18,
+            "stop": 7,
+            "gap-stop": 2,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "breakout20",
+          "signals": 29,
+          "trade_count": 29,
+          "wins": 13,
+          "win_rate_pct": 44.8,
+          "final_cash": 102049.49,
+          "return_pct": 2.05,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1604.34,
+          "avg_loss": -1175.43,
+          "is_pnl": 4259.05,
+          "oos_pnl": -2209.54,
+          "exits": {
+            "time-10d": 20,
+            "stop": 8,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "breakout20",
+          "signals": 28,
+          "trade_count": 28,
+          "wins": 16,
+          "win_rate_pct": 57.1,
+          "final_cash": 114783.9,
+          "return_pct": 14.78,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 2146.91,
+          "avg_loss": -1630.56,
+          "is_pnl": 4946.86,
+          "oos_pnl": 9837.03,
+          "exits": {
+            "gap-stop": 2,
+            "stop": 6,
+            "time-10d": 19,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "breakout20",
+          "signals": 35,
+          "trade_count": 35,
+          "wins": 15,
+          "win_rate_pct": 42.9,
+          "final_cash": 80624.78,
+          "return_pct": -19.38,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1335.4,
+          "avg_loss": -1970.31,
+          "is_pnl": -2728.45,
+          "oos_pnl": -16646.75,
+          "exits": {
+            "time-10d": 19,
+            "stop": 13,
+            "gap-stop": 3
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "breakout20",
+          "signals": 38,
+          "trade_count": 38,
+          "wins": 15,
+          "win_rate_pct": 39.5,
+          "final_cash": 101490.41,
+          "return_pct": 1.49,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2427.22,
+          "avg_loss": -1518.17,
+          "is_pnl": -1481.86,
+          "oos_pnl": 2972.25,
+          "exits": {
+            "time-10d": 23,
+            "stop": 10,
+            "target": 2,
+            "gap-stop": 2,
+            "end": 1
+          }
+        }
+      ]
+    },
+    "bollinger": {
+      "use_risk_overlay": true,
+      "combined_return_pct": -5.82,
+      "combined_final": 470917.84,
+      "total_trades": 132,
+      "total_wins": 50,
+      "win_rate_pct": 37.9,
+      "is_pnl_total": -14801.39,
+      "oos_pnl_total": -14280.77,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "bollinger",
+          "signals": 24,
+          "trade_count": 24,
+          "wins": 10,
+          "win_rate_pct": 41.7,
+          "final_cash": 98505.27,
+          "return_pct": -1.49,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 2022.79,
+          "avg_loss": -1551.62,
+          "is_pnl": -10188.05,
+          "oos_pnl": 8693.32,
+          "exits": {
+            "stop": 7,
+            "gap-stop": 1,
+            "time-10d": 15,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "bollinger",
+          "signals": 33,
+          "trade_count": 33,
+          "wins": 12,
+          "win_rate_pct": 36.4,
+          "final_cash": 84925.36,
+          "return_pct": -15.07,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 2095.12,
+          "avg_loss": -1915.05,
+          "is_pnl": -3752.24,
+          "oos_pnl": -11322.41,
+          "exits": {
+            "stop": 15,
+            "time-10d": 16,
+            "gap-stop": 1,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "bollinger",
+          "signals": 24,
+          "trade_count": 24,
+          "wins": 10,
+          "win_rate_pct": 41.7,
+          "final_cash": 103846.48,
+          "return_pct": 3.85,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 2693.68,
+          "avg_loss": -1649.31,
+          "is_pnl": 7350.87,
+          "oos_pnl": -3504.38,
+          "exits": {
+            "stop": 5,
+            "target": 2,
+            "time-10d": 14,
+            "gap-stop": 3
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "bollinger",
+          "signals": 27,
+          "trade_count": 27,
+          "wins": 7,
+          "win_rate_pct": 25.9,
+          "final_cash": 80498.06,
+          "return_pct": -19.5,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 2330.29,
+          "avg_loss": -1790.7,
+          "is_pnl": -11241.61,
+          "oos_pnl": -8260.32,
+          "exits": {
+            "gap-stop": 1,
+            "stop": 14,
+            "time-10d": 11,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "bollinger",
+          "signals": 24,
+          "trade_count": 24,
+          "wins": 11,
+          "win_rate_pct": 45.8,
+          "final_cash": 103142.67,
+          "return_pct": 3.14,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2400.89,
+          "avg_loss": -1789.78,
+          "is_pnl": 3029.64,
+          "oos_pnl": 113.02,
+          "exits": {
+            "gap-stop": 2,
+            "target": 2,
+            "stop": 8,
+            "time-10d": 12
+          }
+        }
+      ]
+    },
+    "rsi30": {
+      "use_risk_overlay": true,
+      "combined_return_pct": -1.41,
+      "combined_final": 492956.72,
+      "total_trades": 161,
+      "total_wins": 80,
+      "win_rate_pct": 49.7,
+      "is_pnl_total": 19258.32,
+      "oos_pnl_total": -26301.58,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "rsi30",
+          "signals": 27,
+          "trade_count": 27,
+          "wins": 13,
+          "win_rate_pct": 48.1,
+          "final_cash": 99549.25,
+          "return_pct": -0.45,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 1672.04,
+          "avg_loss": -1584.81,
+          "is_pnl": 3988.7,
+          "oos_pnl": -4439.44,
+          "exits": {
+            "time-10d": 19,
+            "stop": 6,
+            "gap-stop": 2
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "rsi30",
+          "signals": 37,
+          "trade_count": 37,
+          "wins": 19,
+          "win_rate_pct": 51.4,
+          "final_cash": 103883.22,
+          "return_pct": 3.88,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1748.21,
+          "avg_loss": -1629.6,
+          "is_pnl": 5540.08,
+          "oos_pnl": -1656.88,
+          "exits": {
+            "stop": 10,
+            "time-10d": 24,
+            "gap-stop": 2,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "rsi30",
+          "signals": 29,
+          "trade_count": 29,
+          "wins": 15,
+          "win_rate_pct": 51.7,
+          "final_cash": 98921.52,
+          "return_pct": -1.08,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 1464.02,
+          "avg_loss": -1645.63,
+          "is_pnl": -398.04,
+          "oos_pnl": -680.44,
+          "exits": {
+            "stop": 4,
+            "time-10d": 22,
+            "gap-stop": 3
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "rsi30",
+          "signals": 35,
+          "trade_count": 35,
+          "wins": 16,
+          "win_rate_pct": 45.7,
+          "final_cash": 86587.71,
+          "return_pct": -13.41,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1479.12,
+          "avg_loss": -1951.48,
+          "is_pnl": -1257.05,
+          "oos_pnl": -12155.22,
+          "exits": {
+            "gap-stop": 5,
+            "stop": 10,
+            "time-10d": 19,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "rsi30",
+          "signals": 33,
+          "trade_count": 33,
+          "wins": 17,
+          "win_rate_pct": 51.5,
+          "final_cash": 104015.02,
+          "return_pct": 4.02,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 1958.59,
+          "avg_loss": -1830.06,
+          "is_pnl": 11384.63,
+          "oos_pnl": -7369.6,
+          "exits": {
+            "gap-stop": 2,
+            "target": 1,
+            "stop": 11,
+            "time-10d": 19
+          }
+        }
+      ]
+    },
+    "momentum20": {
+      "use_risk_overlay": true,
+      "combined_return_pct": 3.2,
+      "combined_final": 515980.17,
+      "total_trades": 190,
+      "total_wins": 89,
+      "win_rate_pct": 46.8,
+      "is_pnl_total": 16841.03,
+      "oos_pnl_total": -860.9,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "momentum20",
+          "signals": 37,
+          "trade_count": 37,
+          "wins": 18,
+          "win_rate_pct": 48.6,
+          "final_cash": 99976.33,
+          "return_pct": -0.02,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 1569.85,
+          "avg_loss": -1488.47,
+          "is_pnl": 2329.35,
+          "oos_pnl": -2353.03,
+          "exits": {
+            "time-10d": 25,
+            "stop": 10,
+            "gap-stop": 1,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "momentum20",
+          "signals": 33,
+          "trade_count": 33,
+          "wins": 13,
+          "win_rate_pct": 39.4,
+          "final_cash": 90895.97,
+          "return_pct": -9.1,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1719.46,
+          "avg_loss": -1572.85,
+          "is_pnl": -8957.53,
+          "oos_pnl": -146.48,
+          "exits": {
+            "time-10d": 18,
+            "stop": 14,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "momentum20",
+          "signals": 34,
+          "trade_count": 34,
+          "wins": 13,
+          "win_rate_pct": 38.2,
+          "final_cash": 100296.09,
+          "return_pct": 0.3,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 2631.02,
+          "avg_loss": -1614.63,
+          "is_pnl": -1779.04,
+          "oos_pnl": 2075.13,
+          "exits": {
+            "target": 2,
+            "stop": 10,
+            "gap-stop": 3,
+            "time-10d": 18,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "momentum20",
+          "signals": 39,
+          "trade_count": 39,
+          "wins": 23,
+          "win_rate_pct": 59.0,
+          "final_cash": 116629.44,
+          "return_pct": 16.63,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1860.29,
+          "avg_loss": -1634.83,
+          "is_pnl": 20599.82,
+          "oos_pnl": -3970.42,
+          "exits": {
+            "time-10d": 28,
+            "stop": 10,
+            "gap-stop": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "momentum20",
+          "signals": 47,
+          "trade_count": 47,
+          "wins": 22,
+          "win_rate_pct": 46.8,
+          "final_cash": 108182.34,
+          "return_pct": 8.18,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2175.73,
+          "avg_loss": -1587.35,
+          "is_pnl": 4648.43,
+          "oos_pnl": 3533.9,
+          "exits": {
+            "stop": 11,
+            "time-10d": 29,
+            "target": 3,
+            "gap-stop": 3,
+            "end": 1
+          }
+        }
+      ]
+    },
+    "sma_cross": {
+      "use_risk_overlay": true,
+      "combined_return_pct": 2.24,
+      "combined_final": 511197.47,
+      "total_trades": 158,
+      "total_wins": 72,
+      "win_rate_pct": 45.6,
+      "is_pnl_total": 14996.48,
+      "oos_pnl_total": -3799.01,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "sma_cross",
+          "signals": 33,
+          "trade_count": 33,
+          "wins": 13,
+          "win_rate_pct": 39.4,
+          "final_cash": 100432.19,
+          "return_pct": 0.43,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 2423.08,
+          "avg_loss": -1553.39,
+          "is_pnl": -859.33,
+          "oos_pnl": 1291.52,
+          "exits": {
+            "gap-stop": 3,
+            "time-10d": 20,
+            "stop": 9,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "sma_cross",
+          "signals": 31,
+          "trade_count": 31,
+          "wins": 13,
+          "win_rate_pct": 41.9,
+          "final_cash": 96444.5,
+          "return_pct": -3.56,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1764.08,
+          "avg_loss": -1471.59,
+          "is_pnl": -3669.92,
+          "oos_pnl": 114.4,
+          "exits": {
+            "time-10d": 19,
+            "stop": 8,
+            "gap-stop": 3,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "sma_cross",
+          "signals": 35,
+          "trade_count": 35,
+          "wins": 14,
+          "win_rate_pct": 40.0,
+          "final_cash": 93986.85,
+          "return_pct": -6.01,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 1599.67,
+          "avg_loss": -1352.78,
+          "is_pnl": -8188.18,
+          "oos_pnl": 2175.04,
+          "exits": {
+            "stop": 9,
+            "gap-stop": 2,
+            "time-10d": 24
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "sma_cross",
+          "signals": 30,
+          "trade_count": 30,
+          "wins": 15,
+          "win_rate_pct": 50.0,
+          "final_cash": 89229.84,
+          "return_pct": -10.77,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1685.72,
+          "avg_loss": -2403.73,
+          "is_pnl": 8475.26,
+          "oos_pnl": -19245.41,
+          "exits": {
+            "time-10d": 15,
+            "gap-stop": 5,
+            "stop": 9,
+            "target": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "sma_cross",
+          "signals": 29,
+          "trade_count": 29,
+          "wins": 17,
+          "win_rate_pct": 58.6,
+          "final_cash": 131104.09,
+          "return_pct": 31.1,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2882.55,
+          "avg_loss": -1491.6,
+          "is_pnl": 19238.65,
+          "oos_pnl": 11865.44,
+          "exits": {
+            "time-10d": 21,
+            "gap-stop": 3,
+            "stop": 3,
+            "target": 2
+          }
+        }
+      ]
+    },
+    "trend_nostop": {
+      "use_risk_overlay": false,
+      "combined_return_pct": -7.64,
+      "combined_final": 461811.23,
+      "total_trades": 227,
+      "total_wins": 109,
+      "win_rate_pct": 48.0,
+      "is_pnl_total": -28853.68,
+      "oos_pnl_total": -9335.14,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "trend_nostop",
+          "signals": 42,
+          "trade_count": 42,
+          "wins": 22,
+          "win_rate_pct": 52.4,
+          "final_cash": 95714.87,
+          "return_pct": -4.29,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 1518.53,
+          "avg_loss": -1884.64,
+          "is_pnl": -7783.31,
+          "oos_pnl": 3498.19,
+          "exits": {
+            "time-10d": 42
+          }
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "trend_nostop",
+          "signals": 35,
+          "trade_count": 35,
+          "wins": 13,
+          "win_rate_pct": 37.1,
+          "final_cash": 81493.97,
+          "return_pct": -18.51,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 1674.62,
+          "avg_loss": -1830.73,
+          "is_pnl": -10849.29,
+          "oos_pnl": -7656.76,
+          "exits": {
+            "time-10d": 34,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "trend_nostop",
+          "signals": 52,
+          "trade_count": 52,
+          "wins": 23,
+          "win_rate_pct": 44.2,
+          "final_cash": 93982.86,
+          "return_pct": -6.02,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 1566.02,
+          "avg_loss": -1449.5,
+          "is_pnl": -6917.65,
+          "oos_pnl": 900.49,
+          "exits": {
+            "time-10d": 51,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "trend_nostop",
+          "signals": 43,
+          "trade_count": 43,
+          "wins": 24,
+          "win_rate_pct": 55.8,
+          "final_cash": 90623.84,
+          "return_pct": -9.38,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 1519.04,
+          "avg_loss": -2412.27,
+          "is_pnl": -226.73,
+          "oos_pnl": -9149.42,
+          "exits": {
+            "time-10d": 42,
+            "end": 1
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "trend_nostop",
+          "signals": 55,
+          "trade_count": 55,
+          "wins": 27,
+          "win_rate_pct": 49.1,
+          "final_cash": 99995.69,
+          "return_pct": -0.0,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 1982.63,
+          "avg_loss": -1911.98,
+          "is_pnl": -3076.7,
+          "oos_pnl": 3072.36,
+          "exits": {
+            "time-10d": 54,
+            "end": 1
+          }
+        }
+      ]
+    },
+    "dip10_nostop": {
+      "use_risk_overlay": false,
+      "combined_return_pct": 4.69,
+      "combined_final": 523440.86,
+      "total_trades": 19,
+      "total_wins": 13,
+      "win_rate_pct": 68.4,
+      "is_pnl_total": 12142.41,
+      "oos_pnl_total": 11298.43,
+      "per_ticker": [
+        {
+          "ticker": "RELIANCE.NS",
+          "strategy": "dip10_nostop",
+          "signals": 0,
+          "trade_count": 0,
+          "wins": 0,
+          "win_rate_pct": 0.0,
+          "final_cash": 100000.0,
+          "return_pct": 0.0,
+          "buy_hold_return_pct": 25.9,
+          "avg_win": 0.0,
+          "avg_loss": 0.0,
+          "is_pnl": 0,
+          "oos_pnl": 0,
+          "exits": {}
+        },
+        {
+          "ticker": "TCS.NS",
+          "strategy": "dip10_nostop",
+          "signals": 2,
+          "trade_count": 2,
+          "wins": 2,
+          "win_rate_pct": 100.0,
+          "final_cash": 100976.42,
+          "return_pct": 0.98,
+          "buy_hold_return_pct": -31.04,
+          "avg_win": 488.2,
+          "avg_loss": 0.0,
+          "is_pnl": 0,
+          "oos_pnl": 976.41,
+          "exits": {
+            "time-10d": 2
+          }
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "strategy": "dip10_nostop",
+          "signals": 3,
+          "trade_count": 3,
+          "wins": 2,
+          "win_rate_pct": 66.7,
+          "final_cash": 106628.05,
+          "return_pct": 6.63,
+          "buy_hold_return_pct": 14.65,
+          "avg_win": 4383.06,
+          "avg_loss": -2138.07,
+          "is_pnl": 4483.76,
+          "oos_pnl": 2144.29,
+          "exits": {
+            "time-10d": 3
+          }
+        },
+        {
+          "ticker": "INFY.NS",
+          "strategy": "dip10_nostop",
+          "signals": 8,
+          "trade_count": 8,
+          "wins": 4,
+          "win_rate_pct": 50.0,
+          "final_cash": 103840.68,
+          "return_pct": 3.84,
+          "buy_hold_return_pct": -33.07,
+          "avg_win": 2281.85,
+          "avg_loss": -1321.68,
+          "is_pnl": -3258.39,
+          "oos_pnl": 7099.07,
+          "exits": {
+            "time-10d": 8
+          }
+        },
+        {
+          "ticker": "SBIN.NS",
+          "strategy": "dip10_nostop",
+          "signals": 6,
+          "trade_count": 6,
+          "wins": 5,
+          "win_rate_pct": 83.3,
+          "final_cash": 111995.71,
+          "return_pct": 12.0,
+          "buy_hold_return_pct": 115.43,
+          "avg_win": 2709.03,
+          "avg_loss": -1549.43,
+          "is_pnl": 10917.04,
+          "oos_pnl": 1078.66,
+          "exits": {
+            "time-10d": 6
+          }
+        }
+      ]
+    }
+  }
+}

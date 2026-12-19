@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.log
+# Downloaded market data and large generated trade/equity dumps.
+# Published evidence is results/*.md + results/*.json only.
+bnf/data/
+extensive/data/
+**/results/trades.csv
+**/results/equity.csv
