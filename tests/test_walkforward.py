@@ -49,6 +49,20 @@ for bps in [0, 10, 50, 200]:
     totals.append((1 + d).prod())
 check("higher costs never help", all(a >= b for a, b in zip(totals, totals[1:])))
 
+# Enter 50/50 one day after the signal. A gains 25% and B loses 25%,
+# so restoring 50/50 from 62.5/37.5 trades 12.5% on each side.
+# Switching entirely to B then trades 50% each way, followed by a hold.
+pair = pd.DataFrame({"A": [100, 125, 125, 125, 125],
+                     "B": [100, 75, 75, 75, 75]}, index=p.index[:5])
+alloc = pd.DataFrame({"A": [0.5, 0.5, 0, 0, 0],
+                      "B": [0.5, 0.5, 1, 1, 1]}, index=pair.index)
+net, turnover = wf.simulate(pair, alloc, 20)
+check("two-ticker turnover includes drift and both sides of a switch",
+      np.array_equal(turnover, [0, 1, 0.25, 1, 0]))
+# Gross return is zero every day, so only the 20 bps cost remains.
+check("two-ticker daily cost drag at 20 bps",
+      np.array_equal(net, [0, -0.002, -0.0005, -0.002, 0]))
+
 # momentum picks the strongest trailing performer at a month end
 mom = p / p.shift(126) - 1
 weights = wf.w_momentum(p, 126, 1)
@@ -68,6 +82,20 @@ tv = wf.w_trend_vol(p)
 check("trend_vol exposure in [0,1]",
       tv.sum(axis=1).between(-1e-9, 1 + 1e-9).all())
 check("trend_vol flat during SMA200 warmup", tv.iloc[:199].sum().sum() == 0.0)
+
+# A rising series keeps the trend filter on from the first full SMA.
+# One extra 10% return raises the 60-day sample std to 0.10 / sqrt(60)
+# until the spike leaves the window. Otherwise exposure should be 100%.
+returns = np.full(300, 0.001)
+returns[220] += 0.10
+rising = pd.DataFrame({"A": 100 * np.cumprod(1 + returns)}, index=p.index[:300])
+exposure = wf.w_trend_vol(rising, vol_target=0.08)["A"]
+check("trend_vol stays flat until the 200th price on a rising series",
+      exposure.iloc[:199].eq(0).all() and exposure.iloc[199] == 1.0)
+cap = np.ones(len(rising))
+cap[220:280] = 0.08 / (0.10 * np.sqrt(252 / 60))
+check("trend_vol tracks the cap through the spike and recovery",
+      np.allclose(exposure.iloc[199:], cap[199:], rtol=0, atol=1e-12))
 
 # RSI regime: weights sum to 0 or 1, only qualifiers held
 rw = wf.w_rsi_regime(p)
