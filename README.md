@@ -161,6 +161,12 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python research/walkforward.py  # walk-forward pipeline
 ```
 
+To preview any selection without network access or file writes, add
+`--dry-run`. For example, `python3 fetch_data.py --etf --dry-run` lists
+the eight ETFs used in the walk-forward study. Omit `--dry-run` to
+refresh just those 10-year CSVs in `extensive/data/`. For a full run
+from scratch use `--extensive`, which already includes the ETFs.
+
 `fetch_data.py` uses the Yahoo Finance v8 chart endpoint, writes
 `date,open,high,low,close,volume` CSVs, and fails loudly if Yahoo
 returns too few rows, there is no synthetic-data fallback. Downloaded

@@ -8,6 +8,8 @@ backtests used:
   python3 fetch_data.py              # both datasets
   python3 fetch_data.py --bnf        # 5 NSE tickers, 5y  -> bnf/data/
   python3 fetch_data.py --extensive  # 28 tickers, 10y   -> extensive/data/
+  python3 fetch_data.py --etf        # 8 ETFs, 10y       -> extensive/data/
+  python3 fetch_data.py --etf --dry-run  # preview without downloading
 
 Writes date,open,high,low,close,volume CSVs. Fails loudly if Yahoo
 returns too few rows for a ticker; there is no synthetic fallback.
@@ -23,24 +25,24 @@ import os
 import sys
 from datetime import datetime, timezone
 
-import requests
-
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 BNF_TICKERS = ["RELIANCE.NS", "TCS.NS", "HDFCBANK.NS", "INFY.NS", "SBIN.NS"]
+ETF_TICKERS = ["SPY", "QQQ", "DIA", "IWM", "VTI", "EFA", "GLD", "TLT"]
 EXTENSIVE_TICKERS = [
     # INDIA
     "RELIANCE.NS", "TCS.NS", "HDFCBANK.NS", "INFY.NS", "SBIN.NS",
     "ITC.NS", "MARUTI.NS", "LT.NS", "HINDUNILVR.NS", "BAJFINANCE.NS",
     # US
     "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "JPM", "JNJ", "XOM", "PG",
-    # ETF
-    "SPY", "QQQ", "DIA", "IWM", "VTI", "EFA", "GLD", "TLT",
+    *ETF_TICKERS,
 ]
 
 
 def fetch_ohlc(ticker: str, range_: str, min_rows: int) -> list[dict]:
     """Yahoo v8 chart API daily OHLC. Returns rows; raises on failure."""
+    import requests
+
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
            f"?range={range_}&interval=1d")
     r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
@@ -76,20 +78,33 @@ def download(tickers: list[str], range_: str, min_rows: int, out_dir: str) -> No
         print(f"{t}: {len(rows)} rows {rows[0]['date']} to {rows[-1]['date']} -> {path}")
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--bnf", action="store_true",
-                    help="only the BNF dataset (5 NSE tickers, 5y)")
+                    help="fetch the BNF dataset (5 NSE tickers, 5y)")
     ap.add_argument("--extensive", action="store_true",
-                    help="only the extensive dataset (28 tickers, 10y)")
-    args = ap.parse_args()
-    do_bnf = args.bnf or not args.extensive
-    do_extensive = args.extensive or not args.bnf
-    if do_bnf:
-        download(BNF_TICKERS, "5y", 200, os.path.join(BASE, "bnf", "data"))
-    if do_extensive:
-        download(EXTENSIVE_TICKERS, "10y", 500,
-                 os.path.join(BASE, "extensive", "data"))
+                    help="fetch all 28 tickers including ETFs (10y)")
+    ap.add_argument("--etf", action="store_true",
+                    help="fetch the ETF subset of extensive (8 tickers, 10y)")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="list tickers without downloading or writing files")
+    args = ap.parse_args(argv)
+
+    default = not (args.bnf or args.extensive or args.etf)
+    datasets = []
+    if default or args.bnf:
+        datasets.append(("bnf", BNF_TICKERS, "5y", 200))
+    if default or args.extensive:
+        datasets.append(("extensive", EXTENSIVE_TICKERS, "10y", 500))
+    elif args.etf:
+        datasets.append(("extensive", ETF_TICKERS, "10y", 500))
+
+    for name, tickers, period, min_rows in datasets:
+        if args.dry_run:
+            print(f"{name}/data/ ({period}): {', '.join(tickers)}")
+        else:
+            download(tickers, period, min_rows, os.path.join(BASE, name, "data"))
     return 0
 
 
