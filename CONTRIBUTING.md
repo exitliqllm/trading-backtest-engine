@@ -41,6 +41,19 @@ If you changed an engine, also re-run it end to end and paste the
 headline line (system vs buy-and-hold, trades) into the PR description,
 noting that a fresh data window shifts the numbers.
 
+## Refreshing the README tables
+
+From the repository root, print the benchmark headings and strategy
+tables from `research/results/walkforward_summary.json` (standard library
+only, no downloads):
+
+```bash
+python3 scripts/readme_tables.py
+```
+
+Replace each heading and table separately so the commentary between
+tables stays intact. The script does not edit the README.
+
 ## Good first issues
 
 Issues labelled `good first issue` are small and scoped, for example:
